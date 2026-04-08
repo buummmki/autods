@@ -1,0 +1,1517 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safety Switching Devices - 안전 스위칭 장치 | 오토디에스</title>
+    <meta name="description" content="오토디에스의 Safety Switching Devices는 산업 안전 시스템을 위한 고성능 안전 스위칭 장치입니다. 비상 정지, 안전 게이트 모니터링, 라이트 커튼 제어 등 다양한 안전 기능을 제공합니다.">
+    <meta name="keywords" content="안전 스위칭 장치, 안전 릴레이, 비상 정지, 안전 게이트 모니터링, 산업 안전, 기계 안전, 오토디에스">
+    
+    <!-- Open Graph 태그 -->
+    <meta property="og:title" content="Safety Switching Devices - 안전 스위칭 장치 | 오토디에스">
+    <meta property="og:description" content="오토디에스의 Safety Switching Devices는 산업 안전 시스템을 위한 고성능 안전 스위칭 장치입니다. 비상 정지, 안전 게이트 모니터링, 라이트 커튼 제어, 양손 제어 등 다양한 안전 기능을 하나의 장치로 통합하여 제공합니다.">
+    <meta property="og:image" content="//ecimg.cafe24img.com/pg1327b23079231000/autods1/web/upload/safety-switching-devices-main.webp">
+    <meta property="og:url" content="https://www.autods.co.kr/Safety-switching-devices.html">
+    <meta property="og:type" content="website">
+    
+    <!-- 파비콘 -->
+    <link rel="icon" href="//ecimg.cafe24img.com/pg1327b23079231000/autods1/web/upload/favicon.ico" type="image/x-icon">
+    
+    <!-- CSS 파일 -->
+    <link rel="stylesheet" href="css/common.css">
+    
+    <style>
+        /* 전체 스타일 리셋 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Malgun Gothic', '맑은 고딕', sans-serif;
+        }
+        
+        body {
+            color: #333;
+            background-color: #fff;
+            line-height: 1.5;
+        }
+        
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        
+        ul, li {
+            list-style: none;
+        }
+        
+        /* 헤더 스타일 */
+        .header-top {
+            background-color: #f8f8f8;
+            border-bottom: 1px solid #e5e5e5;
+        }
+        
+        .header-top-inner {
+            display: flex;
+            justify-content: flex-end;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 8px 15px;
+            font-size: 12px;
+        }
+        
+        .header-top-inner a {
+            margin-left: 15px;
+            color: #666;
+        }
+        
+        .header-top-inner a:hover {
+            color: #ff6c25;
+        }
+        
+        .header-main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #ff6c25;
+        }
+        
+        .logo img {
+            max-height: 50px;
+        }
+        
+        .search-box {
+            position: relative;
+            width: 300px;
+        }
+        
+        .search-box input {
+            width: 100%;
+            padding: 10px 40px 10px 15px;
+            border: 1px solid #ddd;
+            border-radius: 20px;
+            font-size: 14px;
+        }
+        
+        .search-box button {
+            position: absolute;
+            right: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: none;
+            border: none;
+            cursor: pointer;
+            color: #666;
+        }
+        
+        /* 메인 네비게이션 */
+        .main-nav {
+            background-color: #ff6c25;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            height: 50px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .main-nav-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0;
+            width: 100%;
+        }
+        
+        .main-nav-item {
+            position: relative;
+            transition: all 0.3s ease;
+            margin: 0;
+            flex: 1;
+            text-align: center;
+        }
+        
+        .main-nav-item > a {
+            display: block;
+            padding: 15px;
+            color: white;
+            font-weight: 500;
+            text-align: center;
+            letter-spacing: 0.5px;
+            transition: all 0.3s ease;
+        }
+        
+        .main-nav-item.has-submenu > a {
+            padding-right: 0;
+        }
+        
+        .submenu {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            width: 100%;
+            background-color: white;
+            box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+            display: none;
+            z-index: 100;
+        }
+        
+        .main-nav-item:hover .submenu {
+            display: block;
+        }
+        
+        .submenu a {
+            display: block;
+            padding: 10px 15px;
+            color: #333;
+            border-bottom: 1px solid #eee;
+            transition: background-color 0.3s;
+        }
+        
+        .submenu a:hover {
+            background-color: #f5f5f5;
+            color: #ff6c25;
+        }
+        
+        /* 모바일 메뉴 토글 버튼 */
+        .mobile-menu-toggle {
+            display: none;
+            flex-direction: column;
+            justify-content: space-between;
+            width: 30px;
+            height: 21px;
+            cursor: pointer;
+            z-index: 101;
+        }
+        
+        .mobile-menu-toggle span {
+            display: block;
+            height: 3px;
+            width: 100%;
+            background-color: #333;
+            transition: all 0.3s;
+        }
+        
+        /* 모바일 메뉴 토글 버튼 활성화 상태 */
+        .mobile-menu-toggle.active span:nth-child(1) {
+            transform: translateY(9px) rotate(45deg);
+        }
+        
+        .mobile-menu-toggle.active span:nth-child(2) {
+            opacity: 0;
+        }
+        
+        .mobile-menu-toggle.active span:nth-child(3) {
+            transform: translateY(-9px) rotate(-45deg);
+        }
+        
+        /* 서브메뉴 토글 버튼 */
+        .submenu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            width: 30px;
+            height: 30px;
+            position: absolute;
+            right: 10px;
+            top: 10px;
+            cursor: pointer;
+        }
+        
+        .submenu-toggle:before {
+            content: '+';
+            font-size: 20px;
+            color: white;
+        }
+        
+        .submenu-toggle.active:before {
+            content: '-';
+        }
+        
+        /* 오버레이 */
+        .overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            z-index: 99;
+        }
+        
+        .overlay.active {
+            display: block;
+        }
+        
+        /* 제품 상세 페이지 스타일 */
+        .product-detail {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        .product-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        .product-header h1 {
+            font-size: 36px;
+            margin-bottom: 15px;
+            color: #333;
+        }
+        
+        .product-header p {
+            font-size: 18px;
+            color: #666;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .product-image {
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .product-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        .product-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 60px;
+        }
+        
+        .product-info {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .product-info p {
+            font-size: 16px;
+            line-height: 1.6;
+            color: #555;
+            margin-bottom: 20px;
+        }
+        
+        .product-specs {
+            margin-top: auto;
+            background-color: #f8f8f8;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+        
+        .specs-title {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: #333;
+        }
+        
+        .specs-list {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+        
+        .specs-item {
+            background-color: white;
+            padding: 10px 15px;
+            border-radius: 6px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        
+        .specs-item strong {
+            display: block;
+            margin-bottom: 5px;
+            color: #ff6c25;
+        }
+        
+        @media (max-width: 768px) {
+            .product-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .specs-list {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        .product-features {
+            margin-bottom: 40px;
+        }
+        
+        .product-features h2 {
+            font-size: 28px;
+            margin-bottom: 20px;
+            color: #333;
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .feature-item {
+            background-color: #f9f9f9;
+            border-radius: 10px;
+            padding: 25px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .feature-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .feature-item h3 {
+            font-size: 20px;
+            margin-bottom: 15px;
+            color: #ff6c25;
+        }
+        
+        .feature-item p {
+            color: #666;
+            font-size: 16px;
+        }
+        
+        .product-applications {
+            margin-bottom: 40px;
+        }
+        
+        .product-applications h2 {
+            font-size: 28px;
+            margin-bottom: 20px;
+            color: #333;
+        }
+        
+        .applications-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .application-item {
+            background-color: #f9f9f9;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+        }
+        
+        .application-item h3 {
+            font-size: 18px;
+            margin-bottom: 10px;
+            color: #ff6c25;
+        }
+        
+        .application-item p {
+            color: #666;
+            font-size: 14px;
+        }
+        
+        .call-to-action {
+            background-color: #f5f5f5;
+            padding: 40px;
+            border-radius: 10px;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        .call-to-action h2 {
+            font-size: 28px;
+            margin-bottom: 15px;
+            color: #333;
+        }
+        
+        .call-to-action p {
+            font-size: 18px;
+            color: #666;
+            margin-bottom: 20px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: #ff6c25;
+            color: white;
+            border-radius: 5px;
+            font-size: 18px;
+            transition: background-color 0.3s;
+        }
+        
+        .cta-button:hover {
+            background-color: #e55a1a;
+        }
+        
+        /* 푸터 스타일 */
+        footer {
+            background-color: #333;
+            color: #fff;
+            padding: 40px 0 20px;
+        }
+        
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+        }
+        
+        .footer-column h3 {
+            font-size: 18px;
+            margin-bottom: 20px;
+            color: #ff6c25;
+        }
+        
+        .footer-logo {
+            margin-bottom: 20px;
+        }
+        
+        .footer-logo img {
+            max-width: 180px;
+        }
+        
+        .footer-links {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .footer-links a {
+            margin-bottom: 10px;
+            color: #ccc;
+            font-size: 14px;
+            transition: color 0.3s;
+        }
+        
+        .footer-links a:hover {
+            color: #ff6c25;
+        }
+        
+        .footer-contact p {
+            margin-bottom: 10px;
+            color: #ccc;
+            font-size: 14px;
+        }
+        
+        .social-icons {
+            display: flex;
+            margin-top: 15px;
+        }
+        
+        .social-icons a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 36px;
+            height: 36px;
+            margin-right: 10px;
+            background-color: #444;
+            border-radius: 50%;
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+            transition: background-color 0.3s;
+        }
+        
+        .social-icons a:hover {
+            background-color: #ff6c25;
+        }
+        
+        .footer-bottom {
+            max-width: 1200px;
+            margin: 30px auto 0;
+            padding-top: 20px;
+            border-top: 1px solid #444;
+            text-align: center;
+            font-size: 14px;
+            color: #888;
+        }
+        
+        /* 반응형 스타일 */
+        @media (max-width: 1024px) {
+            .product-header h1 {
+                font-size: 32px;
+            }
+            
+            .product-features h2, .product-specs h2, .product-applications h2, .call-to-action h2 {
+                font-size: 24px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .product-header h1 {
+                font-size: 28px;
+            }
+            
+            .product-header p {
+                font-size: 16px;
+            }
+            
+            .feature-item, .application-item {
+                padding: 20px;
+            }
+            
+            .feature-item h3 {
+                font-size: 18px;
+            }
+            
+            .specs-table th, .specs-table td {
+                padding: 10px;
+            }
+            
+            .call-to-action {
+                padding: 30px 20px;
+            }
+            
+            .call-to-action h2 {
+                font-size: 22px;
+            }
+            
+            .call-to-action p {
+                font-size: 16px;
+            }
+            
+            .cta-button {
+                padding: 10px 25px;
+                font-size: 16px;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .product-header h1 {
+                font-size: 24px;
+            }
+            
+            .product-features h2, .product-specs h2, .product-applications h2, .call-to-action h2 {
+                font-size: 20px;
+            }
+            
+            .features-grid, .applications-list {
+                grid-template-columns: 1fr;
+            }
+            
+            .feature-item h3, .application-item h3 {
+                font-size: 16px;
+            }
+            
+            .specs-table {
+                font-size: 14px;
+            }
+            
+            .call-to-action h2 {
+                font-size: 20px;
+            }
+            
+            .call-to-action p {
+                font-size: 14px;
+            }
+        }
+        
+        /* 모바일 메뉴 스타일 */
+        @media (max-width: 992px) {
+            .header-main {
+                padding: 15px;
+            }
+            
+            .logo {
+                font-size: 24px;
+            }
+            
+            .logo img {
+                max-height: 40px;
+            }
+            
+            .search-box {
+                width: 200px;
+            }
+            
+            .mobile-menu-toggle {
+                display: flex;
+            }
+            
+            .main-nav-inner {
+                flex-direction: column;
+                position: fixed;
+                top: 0;
+                right: -300px;
+                width: 300px;
+                height: 100vh;
+                background-color: white;
+                box-shadow: -5px 0 15px rgba(0,0,0,0.1);
+                transition: right 0.3s;
+                overflow-y: auto;
+                padding: 80px 0 20px;
+                z-index: 100;
+            }
+            
+            .main-nav-inner.active {
+                right: 0;
+            }
+            
+            .main-nav-item {
+                width: 100%;
+            }
+            
+            .main-nav-item > a {
+                color: #333;
+                border-bottom: 1px solid #eee;
+                padding: 15px 20px;
+            }
+            
+            .main-nav-item:hover > a {
+                background-color: transparent;
+                color: #ff6c25;
+            }
+            
+            .submenu {
+                position: static;
+                width: 100%;
+                box-shadow: none;
+                display: none;
+                background-color: #f9f9f9;
+            }
+            
+            .submenu-toggle {
+                display: block;
+            }
+            
+            .submenu-toggle.active + .submenu {
+                display: block;
+            }
+            
+            .submenu a {
+                padding: 12px 30px;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .header-top-inner {
+                justify-content: center;
+            }
+            
+            .header-top-inner a {
+                margin: 0 10px;
+            }
+            
+            .header-main {
+                flex-wrap: wrap;
+            }
+            
+            .search-box {
+                width: 100%;
+                margin-top: 15px;
+                position: relative;
+                right: auto;
+                top: auto;
+                transform: none;
+            }
+            
+            .main-nav-inner {
+                width: 100%;
+                right: -100%;
+            }
+        }
+        
+        /* 제품 갤러리 섹션 스타일 */
+        .product-gallery {
+            margin: 60px 0;
+        }
+        
+        .gallery-title {
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: #333;
+            text-align: center;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .gallery-title:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 50px;
+            height: 3px;
+            background-color: #ff6c25;
+        }
+
+        .gallery-subtitle {
+            font-size: 16px;
+            color: #666;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .gallery-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        @media (max-width: 768px) {
+            .gallery-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .gallery-container {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .gallery-item {
+            position: relative;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            cursor: pointer;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            height: 300px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.05);
+        }
+
+        .gallery-caption {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 12px 15px;
+            background-color: rgba(0,0,0,0.7);
+            color: white;
+            font-size: 14px;
+            text-align: center;
+            transition: background-color 0.3s ease;
+            width: 100%;
+            box-sizing: border-box;
+        }
+        
+        .gallery-item:hover .gallery-caption {
+            background-color: rgba(255, 108, 37, 0.8);
+        }
+        
+        /* 갤러리 모달 스타일 */
+        .gallery-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.9);
+            z-index: 1050;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            padding: 20px;
+        }
+
+        .gallery-modal-close {
+            position: absolute;
+            top: 15px;
+            right: 25px;
+            color: white;
+            font-size: 35px;
+            font-weight: bold;
+            cursor: pointer;
+            z-index: 1051;
+        }
+
+        .gallery-modal-content {
+            max-width: 90%;
+            max-height: 80vh;
+            object-fit: contain;
+            margin-bottom: 20px;
+        }
+
+        .gallery-modal-caption {
+            color: white;
+            font-size: 16px;
+            text-align: center;
+            padding: 10px 0;
+        }
+
+        .gallery-modal-prev,
+        .gallery-modal-next {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(0,0,0,0.5);
+            color: white;
+            border: none;
+            font-size: 24px;
+            padding: 15px;
+            cursor: pointer;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background-color 0.3s ease;
+        }
+
+        .gallery-modal-prev {
+            left: 20px;
+        }
+
+        .gallery-modal-next {
+            right: 20px;
+        }
+
+        .gallery-modal-prev:hover,
+        .gallery-modal-next:hover {
+            background-color: rgba(255, 108, 37, 0.8);
+        }
+        
+        /* FAQ 섹션 스타일 */
+        .faq-section {
+            margin: 60px 0;
+        }
+        
+        .faq-title {
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: #333;
+            text-align: center;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .faq-title:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 50px;
+            height: 3px;
+            background-color: #ff6c25;
+        }
+        
+        .faq-subtitle {
+            font-size: 16px;
+            color: #666;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .faq-item {
+            margin-bottom: 15px;
+            border: 1px solid #eee;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        
+        .faq-question {
+            background-color: #f8f8f8;
+            padding: 15px 20px;
+            cursor: pointer;
+            font-weight: 500;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: background-color 0.3s;
+        }
+        
+        .faq-question:hover {
+            background-color: #f0f0f0;
+        }
+        
+        .faq-toggle {
+            font-size: 18px;
+            font-weight: bold;
+        }
+        
+        .faq-answer {
+            padding: 0;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease, padding 0.3s ease;
+        }
+        
+        .faq-answer-content {
+            padding: 20px;
+            line-height: 1.6;
+            color: #555;
+        }
+        
+        .faq-answer-content p {
+            margin-bottom: 10px;
+        }
+        
+        .faq-answer-content p:last-child {
+            margin-bottom: 0;
+        }
+        
+        .faq-answer-content ul {
+            margin-left: 20px;
+            margin-bottom: 10px;
+        }
+        
+        .faq-answer-content li {
+            margin-bottom: 5px;
+            list-style-type: disc;
+        }
+    </style>
+</head>
+<body>
+    <!-- 헤더 -->
+    <header>
+        <div class="header-top">
+            <div class="header-top-inner">
+                <a href="/board/notice/list.html?board_no=1">공지사항</a>
+                <a href="/board/product/list.html?board_no=6">제품문의</a>
+                <a href="/sitemap.html">사이트맵</a>
+            </div>
+        </div>
+        <div class="header-main">
+            <div class="logo">
+                <a href="/"><img src="//ecimg.cafe24img.com/pg1327b23079231000/autods1/web/upload/logo.webp" alt="오토디에스" width="180" height="50"></a>
+            </div>
+            <div class="mobile-menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <form class="search-box" action="/product/search.html" method="get">
+                <input type="text" name="keyword" placeholder="검색어를 입력하세요" required>
+                <button type="submit" aria-label="검색">🔍</button>
+            </form>
+        </div>
+        <!-- 메인 네비게이션 -->
+    <nav class="main-nav">
+        <div class="main-nav-inner">
+            <div class="main-nav-item has-submenu">
+                <a href="company.html">COMPANY</a>
+                <button class="submenu-toggle"></button>
+                <div class="submenu">
+                    <a href="company.html">회사소개</a>
+                    <a href="vision.html">비전</a>
+                    <a href="#">연혁</a>
+                    <a href="#">오시는 길</a>
+                </div>
+            </div>
+            <div class="main-nav-item has-submenu">
+                <a href="PIR20.html">PRODUCT</a>
+                <button class="submenu-toggle"></button>
+                <div class="submenu">
+                    <div class="submenu-item has-submenu">
+                    <a href="Inverter.html">Inverter</a>
+                        <div class="submenu">
+                            <a href="https://www.autods.co.kr/chip-conveyor.html">Chip Conveyor</a>
+                        </div>
+                    </div>
+                    <a href="PIR20.html">PIR20</a>
+                    <a href="Safety-edge.html">Safety Edge</a>
+                    <a href="SpotScan.html">SpotScan</a>
+                    <a href="TopScan.html">TopScan</a>
+                    <a href="ProLoop.html">ProLoop</a>
+                    <a href="DW-Pressure-wave.html">DW-Pressure-wave</a>
+                    <a href="Safety-switching-devices.html">Safety Switching Devices</a>
+                </div>
+            </div>
+            <div class="main-nav-item has-submenu">
+                <a href="sliding-doors.html">APPLICATION</a>
+                <button class="submenu-toggle"></button>
+                <div class="submenu">
+                    <a href="sliding-doors.html">슬라이딩 도어</a>
+                    <a href="industrial-doors.html">산업용 도어</a>
+                    <a href="public-transport.html">대중교통</a>
+                    <a href="Inverter.html">Inverter</a>
+                </div>
+            </div>
+            <div class="main-nav-item">
+                <a href="SERVICE.html">SERVICE</a>
+            </div>
+            <div class="main-nav-item">
+                <a href="/board/notice/list.html?board_no=1">NOTICE</a>
+            </div>
+            <div class="main-nav-item">
+                <a href="product-inquiry.html">INQUIRY</a>
+            </div>
+        </div>
+    </nav>
+    </header>
+    <div class="overlay"></div>
+
+    <!-- 제품 상세 콘텐츠 -->
+    <div class="product-detail">
+        <div class="product-header">
+            <h1>Safety Switching Devices - 안전 스위칭 장치</h1>
+            <p>산업 안전 시스템을 위한 고성능 안전 스위칭 장치로 비상 정지, 안전 게이트 모니터링, 라이트 커튼 제어 등 다양한 안전 기능을 제공합니다.</p>
+        </div>
+
+        <section class="product-content">
+            <div class="product-image">
+                <img src="//ecimg.cafe24img.com/pg1327b23079231000/autods1/web/upload/safety-switching-devices-main.webp" alt="Safety Switching Devices">
+            </div>
+            
+            <div class="product-info">
+                <p>
+                    Safety Switching Devices는 산업 현장에서 안전을 보장하기 위한 고성능 스위칭 장치입니다. 비상 정지, 안전 게이트 모니터링, 라이트 커튼 제어 등 다양한 안전 기능을 하나의 장치로 통합하여 제공합니다.
+                </p>
+                <p>
+                    간편한 설치와 구성이 가능하며, 안전 표준을 충족하는 신뢰성 있는 성능을 제공합니다. 모듈식 설계로 시스템 확장이 용이하여 다양한 산업 환경에 적용할 수 있습니다.
+                </p>
+                
+                <div class="product-specs">
+                    <h3 class="specs-title">주요 사양</h3>
+                    <div class="specs-list">
+                        <div class="specs-item">
+                            <strong>안전 카테고리</strong>
+                            최대 카테고리 4, PL e, SIL 3
+                        </div>
+                        <div class="specs-item">
+                            <strong>전원 공급</strong>
+                            24V DC ±10%
+                        </div>
+                        <div class="specs-item">
+                            <strong>안전 출력</strong>
+                            4 (릴레이 접점)
+                        </div>
+                        <div class="specs-item">
+                            <strong>보조 출력</strong>
+                            2 (반도체)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="product-features">
+            <h2>주요 특징</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <h3>다양한 안전 기능</h3>
+                    <p>비상 정지, 안전 게이트 모니터링, 라이트 커튼 제어, 양손 제어 등 여러 안전 기능을 하나의 장치로 통합하여 제공합니다.</p>
+                </div>
+                <div class="feature-item">
+                    <h3>간편한 설치 및 구성</h3>
+                    <p>직관적인 인터페이스와 간편한 설치 방식으로 빠르게 안전 시스템을 구축할 수 있습니다.</p>
+                </div>
+                <div class="feature-item">
+                    <h3>신뢰성 있는 안전 성능</h3>
+                    <p>엄격한 안전 표준을 준수하여 안정적인 안전 기능을 제공합니다.</p>
+                </div>
+                <div class="feature-item">
+                    <h3>확장 가능한 설계</h3>
+                    <p>다양한 안전 기능을 모듈식으로 확장할 수 있어 안전 시스템 업그레이드가 용이합니다.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-applications">
+            <h2>응용 분야</h2>
+            <div class="applications-list">
+                <div class="application-item">
+                    <h3>공장 자동화</h3>
+                    <p>생산 라인의 다양한 안전 시스템 구축에 적합합니다.</p>
+                </div>
+                <div class="application-item">
+                    <h3>로봇 시스템</h3>
+                    <p>협동 로봇 및 산업용 로봇의 안전 시스템에 활용됩니다.</p>
+                </div>
+                <div class="application-item">
+                    <h3>기계 가공</h3>
+                    <p>CNC 기계 및 가공 장비의 안전 제어에 사용됩니다.</p>
+                </div>
+                <div class="application-item">
+                    <h3>포장 설비</h3>
+                    <p>포장 라인의 안전 모니터링 시스템에 적용됩니다.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="call-to-action">
+            <h2>산업 안전 솔루션에 대해 문의하세요</h2>
+            <p>안전 스위칭 장치 및 기타 산업 안전 솔루션에 대해 더 알아보고 싶으시면 언제든지 문의해 주세요. 전문 상담원이 최적의 솔루션을 제안해 드립니다.</p>
+            <a href="contact.html" class="cta-button">문의하기</a>
+        </div>
+        
+        <!-- FAQ 섹션 -->
+        <section class="faq-section">
+            <h2 class="faq-title">자주 묻는 질문</h2>
+            <p class="faq-subtitle">Safety Switching Devices에 대한 자주 묻는 질문과 답변입니다.</p>
+            
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Safety Switching Devices는 어떤 용도로 사용되나요?
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>Safety Switching Devices는 산업 현장에서 인명과 장비를 보호하기 위한 안전 시스템의 핵심 구성 요소입니다. 다음과 같은 용도로 사용됩니다:</p>
+                            <ul>
+                                <li>자동문 및 산업용 도어의 안전 시스템</li>
+                                <li>기계 안전 영역에서의 접근 제어</li>
+                                <li>비상 정지 모니터링</li>
+                                <li>안전 센서 및 스위치 신호 처리</li>
+                                <li>라이트 커튼, 안전 엣지, 안전 매트 등 다양한 안전 장치와의 통합</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        안전 카테고리와 성능 수준은 무엇을 의미하나요?
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>안전 카테고리와 성능 수준은 안전 장치의 신뢰성과 안전성을 나타내는 국제 표준입니다:</p>
+                            <ul>
+                                <li><strong>안전 카테고리(Safety Category)</strong>: EN ISO 13849-1에 따른 분류로, 카테고리 B부터 4까지 있으며, 숫자가 높을수록 더 높은 안전 수준을 제공합니다.</li>
+                                <li><strong>성능 수준(Performance Level, PL)</strong>: 'a'부터 'e'까지 있으며, 'e'가 가장 높은 안전 수준입니다.</li>
+                                <li><strong>안전 무결성 수준(Safety Integrity Level, SIL)</strong>: IEC 61508 및 IEC 62061 표준에 따른 분류로, SIL 1부터 SIL 3까지 있으며, 숫자가 높을수록 더 높은 안전 수준을 제공합니다.</li>
+                            </ul>
+                            <p>저희 Safety Switching Devices는 최대 카테고리 4, PL e, SIL 3까지 지원하여 가장 높은 수준의 안전을 보장합니다.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        어떤 종류의 안전 센서와 함께 사용할 수 있나요?
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>Safety Switching Devices는 다양한 안전 센서 및 장치와 호환됩니다:</p>
+                            <ul>
+                                <li>비상 정지 버튼</li>
+                                <li>안전 인터록 스위치 및 게이트 모니터</li>
+                                <li>라이트 커튼 및 라이트 배리어</li>
+                                <li>안전 엣지 및 압력 감지 매트</li>
+                                <li>양손 제어 장치</li>
+                                <li>BBC Bircher의 안전 센서 제품군(Safety Edge, DW-Pressure-wave 등)</li>
+                            </ul>
+                            <p>다양한 안전 입력 신호를 처리할 수 있어 통합 안전 시스템 구축이 용이합니다.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        설치 및 배선은 어떻게 하나요?
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>설치 및 배선은 다음과 같은 단계로 진행됩니다:</p>
+                            <ol>
+                                <li>제어 캐비닛 또는 DIN 레일에 장치 설치</li>
+                                <li>전원 공급 연결 (24V DC ±10%)</li>
+                                <li>안전 입력 장치(센서, 스위치 등) 연결</li>
+                                <li>안전 출력(릴레이 접점) 및 보조 출력 연결</li>
+                                <li>필요한 경우 모니터링 및 진단 인터페이스 연결</li>
+                            </ol>
+                            <p>자세한 설치 방법은 제품 매뉴얼을 참조하시거나 기술 지원팀에 문의해 주세요. 안전 관련 장비이므로 자격을 갖춘 인력에 의해 설치되어야 합니다.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        어떤 산업 분야에 적합한가요?
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>Safety Switching Devices는 다음과 같은 다양한 산업 분야에 적합합니다:</p>
+                            <ul>
+                                <li><strong>제조 및 가공 산업</strong>: 기계 가공, 조립 라인, 로봇 공정</li>
+                                <li><strong>자동화 시스템</strong>: 컨베이어 벨트, 패키징 설비, 생산 라인</li>
+                                <li><strong>건물 자동화</strong>: 산업용 도어, 자동문 시스템</li>
+                                <li><strong>물류 및 창고</strong>: 자동화 창고, 물류 설비</li>
+                                <li><strong>운송 산업</strong>: 차량 도어, 승강 플랫폼</li>
+                            </ul>
+                            <p>안전이 중요한 모든 산업 환경에서 사용할 수 있는 다목적 안전 장치입니다.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        정기적인 유지보수가 필요한가요?
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>Safety Switching Devices는 높은 신뢰성을 제공하도록 설계되었지만, 안전 시스템의 일부로서 정기적인 검사가 권장됩니다:</p>
+                            <ul>
+                                <li>일일 또는 주간 기능 점검: 안전 기능이 올바르게 작동하는지 확인</li>
+                                <li>월간 점검: 배선 및 연결 상태 확인</li>
+                                <li>연간 점검: 전체 안전 시스템 검증 및 문서화</li>
+                            </ul>
+                            <p>정확한 유지보수 일정과 절차는 적용 분야 및 현지 안전 규정에 따라 달라질 수 있습니다. 안전이 중요한 설비이므로 제조업체의 권장사항 및 관련 안전 규정을 준수하는 것이 중요합니다.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- 제품 갤러리 섹션 -->
+        <section class="product-gallery">
+            <h2 class="gallery-title">제품 갤러리</h2>
+            <p class="gallery-subtitle">다양한 Safety Switching Devices 제품 및 설치 사례를 확인하세요.</p>
+            
+            <div class="gallery-container">
+                <div class="gallery-item" data-index="0">
+                    <img src="//ecimg.cafe24img.com/pg1327b23079231000/autods1/web/upload/dw-pressure-wave-gallery-3.webp" alt="안전 스위칭 장치 1" loading="lazy">
+                    <div class="gallery-caption">안전 스위칭 장치 설치 예시 1</div>
+                </div>
+                
+                <div class="gallery-item" data-index="1">
+                    <img src="//ecimg.cafe24img.com/pg1327b23079231000/autods1/web/upload/dw-pressure-wave-gallery-1.webp" alt="안전 스위칭 장치 2" loading="lazy">
+                    <div class="gallery-caption">안전 스위칭 장치 설치 예시 2</div>
+                </div>
+                
+                <div class="gallery-item" data-index="2">
+                    <img src="//ecimg.cafe24img.com/pg1327b23079231000/autods1/web/upload/pir20-gallery-3.webp" alt="물류센터 사용사례" loading="lazy">
+                    <div class="gallery-caption">물류센터 사용사례</div>
+                </div>
+            </div>
+            
+            <!-- 갤러리 모달 -->
+            <div class="gallery-modal">
+                <span class="gallery-modal-close">&times;</span>
+                <img class="gallery-modal-content">
+                <div class="gallery-modal-caption"></div>
+                <button class="gallery-modal-prev">&lt;</button>
+                <button class="gallery-modal-next">&gt;</button>
+            </div>
+        </section>
+    </div>
+
+    <!-- 푸터 -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-column">
+                <div class="footer-logo">
+                    <img src="//ecimg.cafe24img.com/pg1327b23079231000/autods1/web/upload/logo-white.webp" alt="오토디에스 로고">
+                </div>
+                <div class="footer-links">
+                    <a href="/company.html">회사소개</a>
+                    <a href="/company.html#vision">비전</a>
+                    <a href="/company.html#history">연혁</a>
+                    <a href="/company.html#partners">파트너사</a>
+                    <a href="/company.html#location">오시는 길</a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h3>제품</h3>
+                <div class="footer-links">
+                    <a href="/product/list.html">제품 카테고리</a>
+                    <a href="/PIR20.html">PIR20</a>
+                    <a href="/SpotScan.html">SpotScan</a>
+                    <a href="/TopScan.html">TopScan</a>
+                    <a href="/Safety-edge.html">Safety Edge</a>
+                    <a href="/ProLoop.html">ProLoop</a>
+                    <a href="/Inverter.html">Inverter</a>
+                    <a href="/DW-Pressure-wave.html">DW-Pressure-wave</a>
+                    <a href="/Safety-switching-devices.html">Safety Switching Devices</a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h3>고객지원</h3>
+                <div class="footer-links">
+                    <a href="/notice.html">공지사항</a>
+                    <a href="/product-inquiry.html">제품문의</a>
+                    <a href="/service.html">서비스</a>
+                    <a href="/sitemap.html">사이트맵</a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h3>연락처</h3>
+                <div class="footer-contact">
+                    <p>📞 010-2553-7150</p>
+                    <p>✉️ autods@autods.co.kr</p>
+                    <p>🏢 경기 하남시 조정대로 150 아이테코 566호</p>
+                    <div class="social-icons">
+                        <a href="#" aria-label="페이스북">F</a>
+                        <a href="#" aria-label="인스타그램">I</a>
+                        <a href="#" aria-label="유튜브">Y</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023 오토디에스. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- 스크립트 -->
+    <script>
+        // 모바일 메뉴 토글
+        document.addEventListener('DOMContentLoaded', function() {
+            const mobileMenuToggle = document.querySelector('.mobile-menu-toggle');
+            const mainNavInner = document.querySelector('.main-nav-inner');
+            const overlay = document.createElement('div');
+            overlay.className = 'overlay';
+            document.body.appendChild(overlay);
+            
+            mobileMenuToggle.addEventListener('click', function() {
+                mobileMenuToggle.classList.toggle('active');
+                mainNavInner.classList.toggle('active');
+                overlay.classList.toggle('active');
+                document.body.style.overflow = mainNavInner.classList.contains('active') ? 'hidden' : '';
+            });
+            
+            overlay.addEventListener('click', function() {
+                mobileMenuToggle.classList.remove('active');
+                mainNavInner.classList.remove('active');
+                overlay.classList.remove('active');
+                document.body.style.overflow = '';
+            });
+            
+            // 모바일에서 서브메뉴 토글
+            const submenuToggles = document.querySelectorAll('.submenu-toggle');
+            submenuToggles.forEach(toggle => {
+                toggle.addEventListener('click', function() {
+                    this.classList.toggle('active');
+                    const submenu = this.nextElementSibling;
+                    if (submenu.style.display === 'block') {
+                        submenu.style.display = 'none';
+                    } else {
+                        submenu.style.display = 'block';
+                    }
+                });
+            });
+            
+            // 스크롤시 헤더 고정
+            window.addEventListener('scroll', function() {
+                const headerMain = document.querySelector('.header-main');
+                if (window.scrollY > 50) {
+                    headerMain.classList.add('scrolled');
+                } else {
+                    headerMain.classList.remove('scrolled');
+                }
+            });
+            
+            // 갤러리 모달
+            var galleryItems = document.querySelectorAll('.gallery-item');
+            var galleryModal = document.querySelector('.gallery-modal');
+            var galleryModalContent = document.querySelector('.gallery-modal-content');
+            var galleryModalCaption = document.querySelector('.gallery-modal-caption');
+            var galleryModalClose = document.querySelector('.gallery-modal-close');
+            var galleryModalPrev = document.querySelector('.gallery-modal-prev');
+            var galleryModalNext = document.querySelector('.gallery-modal-next');
+            var currentIndex = 0;
+            
+            galleryItems.forEach(function(item) {
+                item.addEventListener('click', function() {
+                    currentIndex = parseInt(this.getAttribute('data-index'));
+                    var imgSrc = this.querySelector('img').src;
+                    var caption = this.querySelector('.gallery-caption').textContent;
+                    
+                    galleryModalContent.src = imgSrc;
+                    galleryModalCaption.textContent = caption;
+                    galleryModal.style.display = 'flex';
+                    document.body.style.overflow = 'hidden';
+                });
+            });
+            
+            galleryModalClose.addEventListener('click', function() {
+                galleryModal.style.display = 'none';
+                document.body.style.overflow = '';
+            });
+            
+            galleryModalPrev.addEventListener('click', function() {
+                currentIndex = (currentIndex - 1 + galleryItems.length) % galleryItems.length;
+                updateGalleryModal();
+            });
+            
+            galleryModalNext.addEventListener('click', function() {
+                currentIndex = (currentIndex + 1) % galleryItems.length;
+                updateGalleryModal();
+            });
+            
+            function updateGalleryModal() {
+                var item = galleryItems[currentIndex];
+                var imgSrc = item.querySelector('img').src;
+                var caption = item.querySelector('.gallery-caption').textContent;
+                
+                galleryModalContent.src = imgSrc;
+                galleryModalCaption.textContent = caption;
+            }
+            
+            // FAQ 토글 기능
+            const faqQuestions = document.querySelectorAll('.faq-question');
+            
+            faqQuestions.forEach(function(question) {
+                question.addEventListener('click', function() {
+                    const answer = this.nextElementSibling;
+                    const toggle = this.querySelector('.faq-toggle');
+                    
+                    if (answer.style.maxHeight) {
+                        answer.style.maxHeight = null;
+                        answer.style.padding = '0';
+                        toggle.textContent = '+';
+                    } else {
+                        answer.style.maxHeight = answer.scrollHeight + 'px';
+                        answer.style.padding = '0';
+                        toggle.textContent = '-';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,891 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>제품문의 - BBC Bircher 한국 공식 대리점 | 오토디에스</title>
+    
+    <!-- SEO 메타 태그 -->
+    <meta name="description" content="오토디에스는 스위스 BBC Bircher의 한국 공식 대리점으로서 제품 문의 및 기술 지원을 제공합니다.">
+    <meta name="keywords" content="BBC Bircher, 오토디에스, 자동문 센서, 센서 솔루션, 기술 지원, 제품 문의, 한국 공식 대리점">
+    
+    <!-- 파비콘 -->
+    <link rel="icon" href="//ecimg.cafe24img.com/pg1327b23079231000/autods1/web/upload/favicon.ico" type="image/x-icon">
+    <link rel="shortcut icon" href="//ecimg.cafe24img.com/pg1327b23079231000/autods1/web/upload/favicon.ico" type="image/x-icon">
+    
+    <!-- 캐노니컬 URL -->
+    <link rel="canonical" href="https://autods1.cafe24.com/product-inquiry.html">
+    
+    <!-- 기존 CSS 파일 연결 -->
+    <link rel="stylesheet" href="/css/common.css">
+    <link rel="stylesheet" href="/css/mobile.css">
+    
+    <style>
+        /* 전체 스타일 리셋 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Malgun Gothic', '맑은 고딕', sans-serif;
+        }
+        
+        body {
+            color: #333;
+            background-color: #fff;
+            line-height: 1.5;
+        }
+        
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        
+        ul, li {
+            list-style: none;
+        }
+        
+        /* 헤더 스타일 */
+        .header-top {
+            background-color: #f8f8f8;
+            border-bottom: 1px solid #e5e5e5;
+        }
+        
+        .header-top-inner {
+            display: flex;
+            justify-content: flex-end;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 8px 15px;
+            font-size: 12px;
+        }
+        
+        .header-top-inner a {
+            margin-left: 15px;
+            color: #666;
+        }
+        
+        .header-top-inner a:hover {
+            color: #ff6c25;
+        }
+        
+        .header-main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #ff6c25;
+        }
+        
+        .logo img {
+            max-height: 50px;
+        }
+        
+        .search-box {
+            position: relative;
+            width: 300px;
+            border: 1px solid #ddd;
+            border-radius: 30px;
+            overflow: hidden;
+            margin-right: 20px;
+            display: flex;
+        }
+        
+        .search-box input {
+            width: 100%;
+            padding: 10px 45px 10px 20px;
+            border: none;
+            font-size: 14px;
+            outline: none;
+            box-sizing: border-box;
+            height: 40px;
+        }
+        
+        .search-box button {
+            position: absolute;
+            right: 5px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: #f0f0f0;
+            border: none;
+            cursor: pointer;
+            color: #555;
+            font-size: 16px;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        /* 메인 네비게이션 */
+        .main-nav {
+            background-color: #ff6c25;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            height: 50px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .main-nav-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0;
+            width: 100%;
+        }
+        
+        .main-nav-item {
+            position: relative;
+            transition: all 0.3s ease;
+            margin: 0;
+            flex: 1;
+            text-align: center;
+        }
+        
+        .main-nav-item > a {
+            display: block;
+            padding: 0;
+            color: white;
+            font-weight: 500;
+            text-align: center;
+            letter-spacing: 0.5px;
+            transition: all 0.3s ease;
+            line-height: 50px;
+            font-size: 20px;
+        }
+        
+        .main-nav-item:hover > a {
+            background-color: #e55a1a;
+        }
+        
+        .main-nav-item:hover .submenu {
+            display: block;
+        }
+        
+        .submenu {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            width: 100%;
+            background-color: white;
+            box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+            border-radius: 0;
+            padding: 0;
+            display: none;
+            z-index: 100;
+        }
+        
+        .submenu a {
+            display: block;
+            padding: 10px 15px;
+            color: #333;
+            border-bottom: 1px solid #eee;
+            transition: background-color 0.3s;
+            font-size: 14px;
+        }
+        
+        .submenu a:hover {
+            background-color: #f5f5f5;
+            color: #ff6c25;
+        }
+        
+        /* 서브메뉴 토글 버튼 */
+        .submenu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            width: 30px;
+            height: 30px;
+            position: absolute;
+            right: 10px;
+            top: 10px;
+            cursor: pointer;
+        }
+        
+        .submenu-toggle:before {
+            content: '+';
+            font-size: 20px;
+            color: white;
+        }
+        
+        .submenu-toggle.active:before {
+            content: '-';
+        }
+        
+        /* 푸터 스타일 */
+        .footer {
+            background-color: #333;
+            color: #ccc;
+            padding-top: 60px;
+            margin-top: 60px;
+        }
+        
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+        }
+        
+        .footer-column h3 {
+            color: white;
+            font-size: 18px;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .footer-column h3:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 30px;
+            height: 2px;
+            background-color: #ff6c25;
+        }
+        
+        .footer-links a {
+            display: block;
+            margin-bottom: 10px;
+            color: #ccc;
+            transition: color 0.3s;
+        }
+        
+        .footer-links a:hover {
+            color: white;
+        }
+        
+        .footer-contact p {
+            margin-bottom: 10px;
+        }
+        
+        .social-icons {
+            display: flex;
+            margin-top: 20px;
+        }
+        
+        .social-icons a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 36px;
+            height: 36px;
+            background-color: #444;
+            border-radius: 50%;
+            margin-right: 10px;
+            transition: background-color 0.3s;
+        }
+        
+        .social-icons a:hover {
+            background-color: #ff6c25;
+        }
+        
+        .footer-bottom {
+            background-color: #222;
+            padding: 20px 0;
+            margin-top: 40px;
+            text-align: center;
+            font-size: 14px;
+        }
+        
+        /* Autonics 스타일 QnA 페이지 */
+        .page-title {
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 0 15px;
+        }
+        
+        .page-title h2 {
+            font-size: 32px;
+            color: #333;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+        
+        .inquiry-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+        
+        .inquiry-filter {
+            display: flex;
+            margin-bottom: 20px;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        .inquiry-filter-item {
+            padding: 12px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            position: relative;
+        }
+        
+        .inquiry-filter-item.active {
+            color: #ff6c25;
+            font-weight: bold;
+        }
+        
+        .inquiry-filter-item.active:after {
+            content: '';
+            position: absolute;
+            bottom: -1px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background-color: #ff6c25;
+        }
+        
+        .inquiry-search {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 20px;
+        }
+        
+        .inquiry-search-input {
+            display: flex;
+            width: 100%;
+            max-width: 500px;
+        }
+        
+        .inquiry-search-input input {
+            flex-grow: 1;
+            padding: 10px 15px;
+            border: 1px solid #ddd;
+            border-right: none;
+            border-top-left-radius: 4px;
+            border-bottom-left-radius: 4px;
+        }
+        
+        .inquiry-search-input button {
+            padding: 10px 20px;
+            background-color: #ff6c25;
+            color: white;
+            border: none;
+            border-top-right-radius: 4px;
+            border-bottom-right-radius: 4px;
+            cursor: pointer;
+        }
+        
+        .inquiry-sort {
+            display: flex;
+            align-items: center;
+        }
+        
+        .inquiry-sort-item {
+            margin-left: 15px;
+            padding: 5px 10px;
+            border-radius: 20px;
+            background-color: #f5f5f5;
+            font-size: 14px;
+            cursor: pointer;
+        }
+        
+        .inquiry-sort-item.active {
+            background-color: #ff6c25;
+            color: white;
+        }
+        
+        .inquiry-list {
+            border-top: 2px solid #333;
+        }
+        
+        .inquiry-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        
+        .inquiry-table th {
+            padding: 15px;
+            text-align: center;
+            background-color: #f8f8f8;
+            border-bottom: 1px solid #ddd;
+            font-weight: bold;
+        }
+        
+        .inquiry-table td {
+            padding: 15px;
+            border-bottom: 1px solid #ddd;
+            text-align: center;
+        }
+        
+        .inquiry-table td.subject {
+            text-align: left;
+        }
+        
+        .inquiry-table td.subject a {
+            color: #333;
+            transition: color 0.2s;
+        }
+        
+        .inquiry-table td.subject a:hover {
+            color: #ff6c25;
+            text-decoration: underline;
+        }
+        
+        .inquiry-status {
+            display: inline-block;
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+        
+        .inquiry-status.complete {
+            background-color: #ff6c25;
+            color: white;
+        }
+        
+        .inquiry-status.pending {
+            background-color: #999;
+            color: white;
+        }
+        
+        .pagination {
+            display: flex;
+            justify-content: center;
+            margin-top: 30px;
+        }
+        
+        .pagination a {
+            display: inline-block;
+            width: 36px;
+            height: 36px;
+            line-height: 36px;
+            text-align: center;
+            margin: 0 5px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            transition: all 0.2s;
+        }
+        
+        .pagination a:hover, 
+        .pagination a.active {
+            background-color: #ff6c25;
+            color: white;
+            border-color: #ff6c25;
+        }
+        
+        .pagination a.prev,
+        .pagination a.next {
+            width: auto;
+            padding: 0 15px;
+        }
+        
+        .btn-write {
+            display: block;
+            width: 140px;
+            height: 45px;
+            line-height: 45px;
+            text-align: center;
+            background-color: #ff6c25;
+            color: white;
+            border-radius: 4px;
+            margin: 30px 0 0 auto;
+            font-weight: bold;
+            transition: background-color 0.2s;
+        }
+        
+        .btn-write:hover {
+            background-color: #e55a1a;
+        }
+        
+        /* 반응형 스타일 */
+        @media (max-width: 992px) {
+            .inquiry-table th:nth-child(3),
+            .inquiry-table td:nth-child(3),
+            .inquiry-table th:nth-child(4),
+            .inquiry-table td:nth-child(4) {
+                display: none;
+            }
+            
+            .inquiry-sort {
+                display: none;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .inquiry-filter {
+                overflow-x: auto;
+                white-space: nowrap;
+                -webkit-overflow-scrolling: touch;
+            }
+            
+            .inquiry-filter-item {
+                padding: 12px 15px;
+                font-size: 14px;
+            }
+            
+            .inquiry-table th:nth-child(5),
+            .inquiry-table td:nth-child(5) {
+                display: none;
+            }
+            
+            .page-title h2 {
+                font-size: 24px;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .inquiry-table th,
+            .inquiry-table td {
+                padding: 10px;
+            }
+            
+            .inquiry-table {
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- 상단 헤더 -->
+    <div class="header-top">
+        <div class="header-top-inner">
+            <a href="/board/notice/list.html?board_no=1">공지사항</a>
+            <a href="/board/product/list.html?board_no=6">제품문의</a>
+            <a href="/sitemap.html">사이트맵</a>
+        </div>
+    </div>
+    
+    <!-- 메인 헤더 -->
+    <div class="header-main">
+        <div class="logo">
+            <a href="/"><img src="//ecimg.cafe24img.com/pg1327b23079231000/autods1/web/upload/logo.webp" alt="오토디에스" width="180" height="50"></a>
+        </div>
+        <form class="search-box" action="/product/search.html" method="get">
+            <input type="text" name="keyword" placeholder="검색어를 입력하세요" required>
+            <button type="submit" aria-label="검색">🔍</button>
+        </form>
+    </div>
+    
+    <!-- 메인 네비게이션 -->
+    <nav class="main-nav">
+        <div class="main-nav-inner">
+            <div class="main-nav-item has-submenu">
+                <a href="company.html">COMPANY</a>
+                <button class="submenu-toggle"></button>
+                <div class="submenu">
+                    <a href="company.html">회사소개</a>
+                    <a href="vision.html">비전</a>
+                    <a href="#">연혁</a>
+                    <a href="#">오시는 길</a>
+                </div>
+            </div>
+            <div class="main-nav-item has-submenu">
+                <a href="PIR20.html">PRODUCT</a>
+                <button class="submenu-toggle"></button>
+                <div class="submenu">
+                    <div class="submenu-item has-submenu">
+                    <a href="Inverter.html">Inverter</a>
+                        <div class="submenu">
+                            <a href="https://www.autods.co.kr/chip-conveyor.html">Chip Conveyor</a>
+                        </div>
+                    </div>
+                    <a href="PIR20.html">PIR20</a>
+                    <a href="Safety-edge.html">Safety Edge</a>
+                    <a href="SpotScan.html">SpotScan</a>
+                    <a href="TopScan.html">TopScan</a>
+                    <a href="ProLoop.html">ProLoop</a>
+                    <a href="DW-Pressure-wave.html">DW-Pressure-wave</a>
+                    <a href="Safety-switching-devices.html">Safety Switching Devices</a>
+                </div>
+            </div>
+            <div class="main-nav-item has-submenu">
+                <a href="sliding-doors.html">APPLICATION</a>
+                <button class="submenu-toggle"></button>
+                <div class="submenu">
+                    <a href="sliding-doors.html">슬라이딩 도어</a>
+                    <a href="industrial-doors.html">산업용 도어</a>
+                    <a href="public-transport.html">대중교통</a>
+                    <a href="Inverter.html">Inverter</a>
+                </div>
+            </div>
+            <div class="main-nav-item">
+                <a href="SERVICE.html">SERVICE</a>
+            </div>
+            <div class="main-nav-item">
+                <a href="/board/notice/list.html?board_no=1">NOTICE</a>
+            </div>
+            <div class="main-nav-item">
+                <a href="product-inquiry.html">INQUIRY</a>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- 페이지 타이틀 -->
+    <div class="page-title">
+        <h2>제품문의</h2>
+    </div>
+    
+    <!-- 문의 컨테이너 -->
+    <div class="inquiry-container">
+        <!-- 필터 -->
+        <div class="inquiry-filter">
+            <div class="inquiry-filter-item">제품 문의</div>
+        </div>
+        
+        <!-- 검색 및 정렬 -->
+        <div class="inquiry-search">
+            <div class="inquiry-search-input">
+                <input type="text" placeholder="검색어를 입력하세요">
+                <button>검색하기</button>
+            </div>
+            <div class="inquiry-sort">
+                <div class="inquiry-sort-item active">최신순</div>
+                <div class="inquiry-sort-item">답변 완료</div>
+                <div class="inquiry-sort-item">답변 예정</div>
+            </div>
+        </div>
+        
+        <!-- 문의 목록 -->
+        <div class="inquiry-list">
+            <table class="inquiry-table">
+                <thead>
+                    <tr>
+                        <th>번호</th>
+                        <th>문의 유형</th>
+                        <th>제품 정보</th>
+                        <th>제목</th>
+                        <th>등록일</th>
+                        <th>답변 여부</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>20</td>
+                        <td>견적/구매문의</td>
+                        <td>SpotScan</td>
+                        <td class="subject"><a href="#">SpotScan 제품견적 요청</a></td>
+                        <td>2023.12.12</td>
+                        <td><span class="inquiry-status pending">처리 예정</span></td>
+                    </tr>
+                    <tr>
+                        <td>19</td>
+                        <td>제품 문의</td>
+                        <td>TopScan</td>
+                        <td class="subject"><a href="#">TopScan 속도(1000mm/s)에 따른 센서 감지 여부</a></td>
+                        <td>2023.12.11</td>
+                        <td><span class="inquiry-status complete">처리 완료</span></td>
+                    </tr>
+                    <tr>
+                        <td>18</td>
+                        <td>선정/대체품 문의</td>
+                        <td>Safety Edge</td>
+                        <td class="subject"><a href="#">Safety Edge 센서 선정 관련 문의</a></td>
+                        <td>2023.12.11</td>
+                        <td><span class="inquiry-status complete">처리 완료</span></td>
+                    </tr>
+                    <tr>
+                        <td>17</td>
+                        <td>선정/대체품 문의</td>
+                        <td>ProLoop</td>
+                        <td class="subject"><a href="#">ProLoop 모델 선정 문의</a></td>
+                        <td>2023.12.10</td>
+                        <td><span class="inquiry-status complete">처리 완료</span></td>
+                    </tr>
+                    <tr>
+                        <td>16</td>
+                        <td>견적/구매문의</td>
+                        <td>Inverter</td>
+                        <td class="subject"><a href="#">Inverter 관련 견적서 요청 드립니다.</a></td>
+                        <td>2023.12.10</td>
+                        <td><span class="inquiry-status complete">처리 완료</span></td>
+                    </tr>
+                    <tr>
+                        <td>15</td>
+                        <td>제품 문의</td>
+                        <td>SpotScan</td>
+                        <td class="subject"><a href="#">SpotScan 접점신호 연결 문의</a></td>
+                        <td>2023.12.09</td>
+                        <td><span class="inquiry-status complete">처리 완료</span></td>
+                    </tr>
+                    <tr>
+                        <td>14</td>
+                        <td>제품 문의</td>
+                        <td>PIR20</td>
+                        <td class="subject"><a href="#">PIR20 수동모드 질문</a></td>
+                        <td>2023.12.09</td>
+                        <td><span class="inquiry-status complete">처리 완료</span></td>
+                    </tr>
+                    <tr>
+                        <td>13</td>
+                        <td>견적/구매문의</td>
+                        <td>Safety Edge</td>
+                        <td class="subject"><a href="#">Safety Edge 견적 문의</a></td>
+                        <td>2023.12.08</td>
+                        <td><span class="inquiry-status complete">처리 완료</span></td>
+                    </tr>
+                    <tr>
+                        <td>12</td>
+                        <td>제품 문의</td>
+                        <td>TopScan</td>
+                        <td class="subject"><a href="#">기존 TopScan 호환여부</a></td>
+                        <td>2023.12.07</td>
+                        <td><span class="inquiry-status complete">처리 완료</span></td>
+                    </tr>
+                    <tr>
+                        <td>11</td>
+                        <td>제품 문의</td>
+                        <td>ProLoop</td>
+                        <td class="subject"><a href="#">ProLoop 브라켓 문의드립니다</a></td>
+                        <td>2023.12.06</td>
+                        <td><span class="inquiry-status complete">처리 완료</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        
+        <!-- 페이지네이션 -->
+        <div class="pagination">
+            <a href="#" class="prev">이전</a>
+            <a href="#" class="active">1</a>
+            <a href="#">2</a>
+            <a href="#">3</a>
+            <a href="#">4</a>
+            <a href="#">5</a>
+            <a href="#" class="next">다음</a>
+        </div>
+        
+        <!-- 문의하기 버튼 -->
+        <a href="#" class="btn-write">문의하기</a>
+    </div>
+    
+    <!-- 푸터 -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>회사 정보</h3>
+                <div class="footer-links">
+                    <a href="/company.html">회사소개</a>
+                    <a href="/company.html#vision">비전</a>
+                    <a href="/company.html#history">연혁</a>
+                    <a href="/company.html#partners">파트너사</a>
+                    <a href="/company.html#location">오시는 길</a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h3>제품</h3>
+                <div class="footer-links">
+                    <a href="/Inverter.html">Inverter</a>
+                    <a href="/PIR20.html">PIR20</a>
+                    <a href="/Safety-edge.html">Safety Edge</a>
+                    <a href="/SpotScan.html">SpotScan</a>
+                    <a href="/TopScan.html">TopScan</a>
+                    <a href="/ProLoop.html">ProLoop</a>
+                    <a href="/DW-Pressure-wave.html">DW-Pressure-wave</a>
+                    <a href="/Safety-switching-devices.html">Safety Switching Devices</a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h3>응용 분야</h3>
+                <div class="footer-links">
+                    <a href="/solution.html#sliding-doors">슬라이딩 도어</a>
+                    <a href="/solution.html#industrial-doors">산업용 도어</a>
+                    <a href="/solution.html#public-transport">대중교통</a>
+                    <a href="/Inverter.html">Inverter</a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h3>고객지원</h3>
+                <div class="footer-links">
+                    <a href="/SERVICE.html">서비스</a>
+                    <a href="/board/notice/list.html?board_no=1">공지사항</a>
+                    <a href="/board/product/list.html?board_no=6">제품문의</a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h3>고객센터</h3>
+                <div class="footer-contact">
+                    <p>📞 010-2553-7150</p>
+                    <p>✉️ autods@autods.co.kr</p>
+                    <p>🏢 경기 하남시 조정대로 150 아이테코 566호</p>
+                </div>
+                <div class="social-icons">
+                    <a href="#" aria-label="페이스북">F</a>
+                    <a href="#" aria-label="인스타그램">I</a>
+                    <a href="#" aria-label="유튜브">Y</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2023 오토디에스. All Rights Reserved.</p>
+        </div>
+    </footer>
+    
+    <!-- 자바스크립트 -->
+    <script>
+        // 모바일 메뉴 토글
+        document.addEventListener('DOMContentLoaded', function() {
+            // 필터 활성화
+            const filterItems = document.querySelectorAll('.inquiry-filter-item');
+            filterItems.forEach(item => {
+                item.addEventListener('click', function() {
+                    // 활성화된 모든 필터 항목 비활성화
+                    filterItems.forEach(i => i.classList.remove('active'));
+                    // 클릭한 항목 활성화
+                    this.classList.add('active');
+                });
+            });
+            
+            // 정렬 활성화
+            const sortItems = document.querySelectorAll('.inquiry-sort-item');
+            sortItems.forEach(item => {
+                item.addEventListener('click', function() {
+                    // 활성화된 모든 정렬 항목 비활성화
+                    sortItems.forEach(i => i.classList.remove('active'));
+                    // 클릭한 항목 활성화
+                    this.classList.add('active');
+                });
+            });
+            
+            // 페이지네이션 활성화
+            const pageLinks = document.querySelectorAll('.pagination a:not(.prev):not(.next)');
+            pageLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    // 활성화된 모든 페이지 링크 비활성화
+                    pageLinks.forEach(l => l.classList.remove('active'));
+                    // 클릭한 링크 활성화
+                    this.classList.add('active');
+                });
+            });
+            
+            // 네비게이션 서브메뉴 모바일 토글
+            const hasSubmenu = document.querySelectorAll('.has-submenu');
+            if (window.innerWidth <= 768) {
+                hasSubmenu.forEach(item => {
+                    const toggle = item.querySelector('.submenu-toggle');
+                    if (toggle) {
+                        toggle.addEventListener('click', function(e) {
+                            e.preventDefault();
+                            const submenu = item.querySelector('.submenu');
+                            if (submenu.style.display === 'block') {
+                                submenu.style.display = 'none';
+                            } else {
+                                submenu.style.display = 'block';
+                            }
+                        });
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>

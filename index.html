@@ -1,0 +1,3738 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>오토디에스 | AutoDs Global BIRCHER 버처/버쳐사의 공식 파트너사</title>
+    
+    <!-- SEO 메타 태그 -->
+    <meta name="description" content="오토디에스 | AutoDs Global BIRCHER 버처/버쳐사의 공식 파트너사 판매처입니다. 스위스 BBC Bircher의 한국 공식 대리점으로서 자동문 센서, 안전 엣지, 접촉 매트 등 최고 품질의 센서 솔루션을 제공합니다.">
+    <meta name="keywords" content="BBC Bircher, 자동문 센서, 안전 엣지, 접촉 매트, 루프 감지기, 센서 솔루션, 오토디에스, AutoDs Global, BIRCHER, 버처, 버쳐">
+    <meta name="author" content="오토디에스">
+    
+    <!-- Open Graph 태그 -->
+    <meta property="og:title" content="오토디에스 - BBC Bircher 한국 공식 대리점">
+    <meta property="og:description" content="스위스 BBC Bircher의 최고 품질 센서 솔루션을 제공하는 한국 공식 대리점입니다.">
+    <meta property="og:image" content="//ecimg.cafe24img.com/pg1327b23079231000/autods1/web/upload/og-image.webp">
+    <meta property="og:url" content="https://autods1.cafe24.com">
+    <meta property="og:type" content="website">
+    
+    <!-- Twitter 카드 -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="오토디에스 - BBC Bircher 한국 공식 대리점">
+    <meta name="twitter:description" content="스위스 BBC Bircher의 최고 품질 센서 솔루션을 제공하는 한국 공식 대리점입니다.">
+    <meta name="twitter:image" content="//ecimg.cafe24img.com/pg1327b23079231000/autods1/web/upload/og-image.webp">
+    
+    <!-- 파비콘 -->
+    <link rel="icon" href="//ecimg.cafe24img.com/pg1327b23079231000/autods1/web/upload/favicon.ico" type="image/x-icon">
+    <link rel="shortcut icon" href="//ecimg.cafe24img.com/pg1327b23079231000/autods1/web/upload/favicon.ico" type="image/x-icon">
+    
+    <!-- 캐노니컬 URL -->
+    <link rel="canonical" href="https://autods1.cafe24.com">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- A-Frame 라이브러리 추가 -->
+    <script src="https://aframe.io/releases/1.4.0/aframe.min.js"></script>
+    
+    <!-- 구조화된 데이터 -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "오토디에스",
+        "url": "https://autods1.cafe24.com",
+        "logo": "//ecimg.cafe24img.com/pg1327b23079231000/autods1/web/upload/logo.webp",
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "010-2553-7150",
+            "email": "autods@autods.co.kr",
+            "contactType": "customer service"
+        },
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "조정대로 150 아이테코 566호",
+            "addressLocality": "하남시",
+            "addressRegion": "경기도",
+            "postalCode": "12925",
+            "addressCountry": "KR"
+        }
+    }
+    </script>
+    
+    <!-- CSS 파일 -->
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/mobile.css">
+    
+    <style>
+        /* 전체 스타일 리셋 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Malgun Gothic', '맑은 고딕', sans-serif;
+        }
+        
+        body {
+            color: #333;
+            background-color: #fff;
+            line-height: 1.5;
+        }
+        
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        
+        ul, li {
+            list-style: none;
+        }
+        
+        /* 헤더 스타일 */
+        .header-top {
+            background-color: #f8f8f8;
+            border-bottom: 1px solid #e5e5e5;
+        }
+        
+        .header-top-inner {
+            display: flex;
+            justify-content: flex-end;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 8px 15px;
+            font-size: 12px;
+        }
+        
+        .header-top-inner a {
+            margin-left: 15px;
+            color: #666;
+        }
+        
+        .header-top-inner a:hover {
+            color: #ff6c25;
+        }
+        
+        /* 언어 전환 버튼 스타일 */
+        .language-selector {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            margin-left: 15px;
+        }
+        
+        .language-selector button {
+            background: none;
+            border: none;
+            color: #666;
+            font-size: 12px;
+            cursor: pointer;
+            padding: 3px 8px;
+            border-radius: 3px;
+            transition: all 0.3s ease;
+        }
+        
+        .language-selector button:hover {
+            color: #ff6c25;
+            background-color: rgba(255, 108, 37, 0.1);
+        }
+        
+        .language-selector button.active {
+            color: #ff6c25;
+            background-color: rgba(255, 108, 37, 0.2);
+            font-weight: bold;
+        }
+        
+        .language-selector .separator {
+            color: #ccc;
+            font-size: 10px;
+        }
+        
+        .header-main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #ff6c25;
+        }
+        
+        .logo img {
+            max-height: 50px;
+            filter: drop-shadow(0 4px 6px rgba(0,0,0,0.2));
+        }
+        
+        /* 검색창 스타일 개선 - DW-Pressure-wave.html과 동일하게 설정 */
+        .search-box {
+            position: relative;
+            width: 300px;
+            border: 1px solid #ddd;
+            border-radius: 30px;
+            overflow: hidden;
+            margin-right: 20px;
+            display: flex;
+        }
+        
+        .search-box input {
+            width: 100%;
+            padding: 10px 45px 10px 20px;
+            border: none;
+            font-size: 14px;
+            outline: none;
+            box-sizing: border-box;
+            height: 40px;
+        }
+        
+        .search-box button {
+            position: absolute;
+            right: 5px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: #f0f0f0;
+            border: none;
+            cursor: pointer;
+            color: #555;
+            font-size: 16px;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .search-box button span {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            height: 100%;
+            font-size: 18px; /* 아이콘 크기 조정 */
+            margin: 0;
+            padding: 0;
+        }
+        
+        .search-box button:focus {
+            outline: none;
+        }
+        
+        /* 메인 네비게이션 */
+        .main-nav {
+            background-color: #ff6c25;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+        }
+        
+        .main-nav-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0;
+            width: 100%;
+        }
+        
+        .main-nav-item {
+            position: relative;
+            transition: all 0.3s ease;
+            margin: 0;
+            flex: 1;
+            text-align: center;
+            min-width: 0;
+        }
+        
+        .main-nav-item > a {
+            display: block;
+            padding: 15px;
+            color: white;
+            font-weight: 500;
+            text-align: center;
+            letter-spacing: 0.5px;
+            transition: all 0.3s ease;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        
+        .main-nav-item:hover > a {
+            background-color: #e55a1a;
+        }
+        
+        /* 서브메뉴 토글 버튼 */
+        .submenu-toggle {
+            display: none;
+            background: transparent;
+            border: none;
+            position: absolute;
+            right: 5px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 30px;
+            height: 30px;
+            cursor: pointer;
+            z-index: 10;
+        }
+        
+        .submenu-toggle:before {
+            content: "+";
+            color: white;
+            font-size: 18px;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+        
+        .submenu {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            width: 100%;
+            background-color: white;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+            border-radius: 0 0 4px 4px;
+            display: none;
+            z-index: 100;
+            transition: all 0.3s ease;
+        }
+        
+        .main-nav-item:hover .submenu {
+            display: block;
+        }
+        
+        .submenu a {
+            display: block;
+            padding: 10px 15px;
+            color: #333;
+            border-bottom: 1px solid #eee;
+            transition: background-color 0.3s;
+            font-size: 14px;
+        }
+        
+        .submenu a:hover {
+            background-color: #f5f5f5;
+            color: #ff6c25;
+        }
+        
+        /* 중첩된 서브메뉴 스타일 */
+        .submenu-item {
+            position: relative;
+        }
+        
+        .submenu-item.has-submenu {
+            position: relative;
+        }
+        
+        .submenu-item.has-submenu > a {
+            display: flex;
+            justify-content: center;   /* 가운데 정렬 */
+            align-items: center;
+            position: relative;
+            padding-right: 18px;       /* 아이콘 공간 확보 */
+        }
+        
+        .submenu-item.has-submenu > a::after {
+            content: "▶";
+            font-size: 10px;
+            position: absolute;
+            right: 8px;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+        
+        .submenu-item .submenu {
+            position: absolute;
+            left: 100%;
+            top: 0;
+            width: 200px;
+            background-color: white;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+            border-radius: 4px;
+            display: none;
+            z-index: 101;
+        }
+        
+        .submenu-item:hover .submenu {
+            display: block;
+        }
+        
+        /* 메인 슬라이더 */
+        .main-slider {
+            position: relative;
+            height: 100vh;
+            overflow: hidden;
+        }
+        
+        .slider-wrapper {
+            position: relative;
+            height: 100%;
+        }
+        
+        .slide {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            transition: opacity 1s ease-in-out;
+        }
+        
+        .slide.active {
+            opacity: 1;
+        }
+        
+        .slide-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(255,255,255,0.1), rgba(255,255,255,0.05));
+            z-index: 1;
+        }
+        
+        /* 깔끔한 배경 스타일 */
+        .clean-background {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+        }
+        
+        .background-pattern {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                radial-gradient(circle at 25% 25%, rgba(52, 152, 219, 0.03) 0%, transparent 50%),
+                radial-gradient(circle at 75% 75%, rgba(231, 76, 60, 0.03) 0%, transparent 50%),
+                radial-gradient(circle at 50% 50%, rgba(46, 204, 113, 0.02) 0%, transparent 50%);
+            background-size: 200px 200px, 300px 300px, 400px 400px;
+            animation: subtle-float 20s ease-in-out infinite;
+        }
+        
+        .background-image {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            filter: brightness(0.8);
+        }
+        
+        /* 2번째 슬라이드만 이미지 크기 조절 */
+        #slide2 .background-image {
+            background-size: contain;
+        }
+        
+        @keyframes subtle-float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-10px) rotate(1deg); }
+        }
+        
+        .slider-content {
+            position: relative;
+            z-index: 10;
+            text-align: center;
+            color: white;
+            padding: 0 20px;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.7);
+        }
+        
+        .slider-content h1 {
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            color: white;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.8);
+            animation: fadeInUp 1s ease-out;
+        }
+        
+        .slider-content p {
+            font-size: 1.3rem;
+            margin-bottom: 2.5rem;
+            color: rgba(255, 255, 255, 0.9);
+            line-height: 1.6;
+            animation: fadeInUp 1s ease-out 0.3s both;
+            text-shadow: 0 1px 3px rgba(0,0,0,0.6);
+        }
+        
+        /* 파트너사 슬라이드 스타일 */
+        .partner-slide {
+            text-align: center;
+        }
+        
+        .partner-slide h1 {
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+            color: #fff;
+        }
+        
+        .partner-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .partner-row {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+        
+        .partner-name {
+            background: rgba(255, 255, 255, 0.95);
+            color: #333;
+            padding: 0.75rem 1.5rem;
+            border-radius: 25px;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+            opacity: 0;
+            transform: translateY(20px);
+            text-shadow: none !important;
+        }
+        
+        .partner-name:hover {
+            transform: translateY(-3px);
+            border-color: #ff6c25;
+            background: #fff;
+        }
+        
+        .partner-subtitle {
+            font-size: 1.2rem;
+            color: #fff;
+            margin-top: 1rem;
+        }
+        
+        .cta-buttons {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            animation: fadeInUp 1s ease-out 0.6s both;
+        }
+        
+        .cta-button {
+            padding: 15px 35px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            backdrop-filter: blur(10px);
+        }
+        
+        .cta-button:not(.secondary) {
+            background: rgba(52, 152, 219, 0.9);
+            color: white;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        
+        .cta-button.secondary {
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+            border: 2px solid rgba(255, 255, 255, 0.5);
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+        
+        .cta-button:not(.secondary):hover {
+            background: linear-gradient(135deg, #2980b9, #1f5f8b);
+        }
+        
+        .cta-button.secondary:hover {
+            background: #3498db;
+            color: white;
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        /* 모바일 반응형 */
+        @media (max-width: 768px) {
+            .slider-content h1 {
+                font-size: 2.5rem;
+            }
+            
+            .slider-content p {
+                font-size: 1.1rem;
+            }
+            
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .cta-button {
+                padding: 12px 30px;
+                font-size: 1rem;
+            }
+            
+            /* 파트너사 슬라이드 모바일 스타일 */
+            .partner-slide h1 {
+                font-size: 2rem;
+                margin-bottom: 1.5rem;
+            }
+            
+            .partner-list {
+                gap: 1rem;
+                margin-bottom: 1.5rem;
+            }
+            
+            .partner-row {
+                gap: 1rem;
+            }
+            
+            .partner-name {
+                padding: 0.5rem 1rem;
+                font-size: 0.9rem;
+            }
+            
+            .partner-subtitle {
+                font-size: 1rem;
+            }
+        }
+        
+        /* Three.js 캔버스 스타일 */
+        .three-canvas {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+        }
+        
+        .slider-controls {
+            position: absolute;
+            bottom: 20px;
+            left: 0;
+            right: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 3;
+        }
+        
+        .slider-prev, .slider-next {
+            background: rgba(0, 0, 0, 0.3);
+            color: white;
+            border: none;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            font-size: 18px;
+            cursor: pointer;
+            margin: 0 10px;
+            transition: background-color 0.3s;
+        }
+        
+        .slider-prev:hover, .slider-next:hover {
+            background: rgba(0, 0, 0, 0.6);
+        }
+        
+        .slider-dots {
+            display: flex;
+            justify-content: center;
+            margin: 0 15px;
+        }
+        
+        .dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.5);
+            border: none;
+            margin: 0 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        
+        .dot.active {
+            background: #ff6c25;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background-color: #ff6c25;
+            color: white;
+            border-radius: 4px;
+            font-weight: 500;
+            transition: background-color 0.3s, box-shadow 0.3s;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        
+        .btn:hover {
+            background-color: #e55a1a;
+            box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+        }
+        
+        /* 제품 카테고리 */
+        .product-categories {
+            padding: 60px 0;
+            background-color: #f8f8f8;
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 28px;
+            margin-bottom: 40px;
+            color: #333;
+            position: relative;
+            text-shadow: 0 1px 2px rgba(0,0,0,0.1);
+        }
+        
+        .section-title:after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 3px;
+            background-color: #ff6c25;
+            margin: 15px auto 0;
+        }
+        
+        .categories-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            padding: 0 15px;
+        }
+        
+        .category-card {
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .category-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+        
+        .category-img {
+            height: 180px;
+            background-color: #f0f0f0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+        
+        .category-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s;
+        }
+        
+        .category-card:hover .category-img img {
+            transform: scale(1.05);
+        }
+        
+        .category-info {
+            padding: 20px;
+        }
+        
+        .category-info h3 {
+            font-size: 18px;
+            margin-bottom: 10px;
+            color: #333;
+        }
+        
+        .category-info p {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 15px;
+        }
+        
+        .btn-sm {
+            font-size: 13px;
+            padding: 8px 15px;
+        }
+        
+        /* 특징 섹션 */
+        .features {
+            padding: 60px 0;
+        }
+        
+        .features-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            padding: 0 15px;
+        }
+        
+        .feature-item {
+            text-align: center;
+            padding: 30px 20px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .feature-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        
+        /* 수정된 특징 아이콘 스타일 */
+        .feature-icon {
+            font-size: 48px; /* 이모지 크기 증가 */
+            color: #ff6c25; /* 브랜드 색상으로 설정 */
+            margin-bottom: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100px;
+            height: 100px;
+            margin: 0 auto 20px;
+            background-color: #fff;
+            border-radius: 50%;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .feature-item:hover .feature-icon {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+        
+        .feature-title {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+        
+        .feature-desc {
+            font-size: 14px;
+            color: #666;
+            line-height: 1.6;
+        }
+        
+        /* 뉴스 섹션 */
+        .news {
+            padding: 60px 0;
+            background-color: #f8f8f8;
+        }
+        
+        .news-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+        
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .news-card {
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .news-img {
+            height: 200px;
+            background-color: #f0f0f0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+        
+        .news-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s;
+        }
+        
+        .news-card:hover .news-img img {
+            transform: scale(1.05);
+        }
+        
+        .news-content {
+            padding: 20px;
+        }
+        
+        .news-date {
+            font-size: 13px;
+            color: #ff6c25;
+            margin-bottom: 10px;
+        }
+        
+        .news-title {
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+        
+        .news-excerpt {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 15px;
+        }
+        
+        /* 콜투액션 섹션 */
+        .cta {
+            padding: 80px 0;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('//ecimg.cafe24img.com/pg1327b23079231000/autods1/web/upload/visual2.webp') center/cover no-repeat;
+            color: white;
+            text-align: center;
+        }
+        
+        .cta-container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+        
+        .cta h2 {
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+        
+        .cta p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+        
+        .btn-white {
+            background-color: white;
+            color: #ff6c25;
+        }
+        
+        .btn-white:hover {
+            background-color: #f5f5f5;
+        }
+        
+        /* 푸터 */
+        .footer {
+            background-color: #333;
+            color: #ccc;
+            padding-top: 60px;
+        }
+        
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+        }
+        
+        .footer-column h3 {
+            color: white;
+            font-size: 18px;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .footer-column h3:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 30px;
+            height: 2px;
+            background-color: #ff6c25;
+        }
+        
+        .footer-links a {
+            display: block;
+            margin-bottom: 10px;
+            color: #ccc;
+            transition: color 0.3s;
+        }
+        
+        .footer-links a:hover {
+            color: white;
+        }
+        
+        .footer-contact p {
+            margin-bottom: 10px;
+        }
+        
+        .social-icons {
+            display: flex;
+            margin-top: 20px;
+        }
+        
+        .social-icons a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 36px;
+            height: 36px;
+            background-color: #444;
+            border-radius: 50%;
+            margin-right: 10px;
+            transition: background-color 0.3s;
+        }
+        
+        .social-icons a:hover {
+            background-color: #ff6c25;
+        }
+        
+        .footer-bottom {
+            background-color: #222;
+            padding: 20px 0;
+            margin-top: 40px;
+            text-align: center;
+            font-size: 14px;
+        }
+        
+        /* 모달 스타일 */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.7);
+            z-index: 1000;
+            overflow-y: auto;
+        }
+        
+        .modal-content {
+            background-color: white;
+            margin: 50px auto;
+            padding: 30px;
+            width: 90%;
+            max-width: 600px;
+            border-radius: 8px;
+            position: relative;
+        }
+        
+        .close-modal {
+            position: absolute;
+            top: 15px;
+            right: 20px;
+            font-size: 28px;
+            font-weight: bold;
+            color: #aaa;
+            cursor: pointer;
+        }
+        
+        .close-modal:hover {
+            color: #333;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 500;
+        }
+        
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+        
+        .required {
+            color: #ff6c25;
+        }
+        
+        .checkbox-label {
+            display: flex;
+            align-items: center;
+            font-weight: normal;
+        }
+        
+        .checkbox-label input {
+            width: auto;
+            margin-right: 10px;
+        }
+        
+        /* 애니메이션 클래스 */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+        
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        /* 모바일 메뉴 및 오버레이 스타일 */
+        .menu-toggle {
+            display: none;
+            flex-direction: column;
+            justify-content: space-around;
+            width: 30px;
+            height: 25px;
+            background: transparent;
+            border: none;
+            cursor: pointer;
+            padding: 0;
+            margin-right: 15px;
+        }
+        
+        .menu-toggle span {
+            width: 100%;
+            height: 3px;
+            background-color: #ff6c25;
+            border-radius: 3px;
+            transition: all 0.3s ease;
+        }
+        
+        .overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            z-index: 99;
+        }
+        
+        /* 검은색 배경 섹션 */
+        .black-section {
+            background-color: #000;
+            height: 50px; /* 높이 조정 */
+            position: relative;
+            z-index: 5;
+        }
+        
+        @media (max-width: 768px) {
+            .main-nav-inner {
+                flex-direction: column;
+                align-items: flex-start;
+                position: fixed;
+                top: 0;
+                left: -280px;
+                width: 280px;
+                height: 100vh;
+                background-color: #fff;
+                padding: 20px 0;
+                box-shadow: 0 0 10px rgba(0,0,0,0.2);
+                overflow-y: auto;
+                transition: left 0.3s ease;
+                z-index: 100;
+            }
+            
+            .main-nav-inner.active {
+                left: 0;
+            }
+            
+            .main-nav-item {
+                width: 100%;
+                flex-basis: auto;
+                text-align: left;
+                border-bottom: 1px solid #eee;
+            }
+            
+            .main-nav-item > a {
+                padding: 15px 20px;
+                color: #333;
+            }
+            
+            .main-nav-item:hover > a {
+                background-color: transparent;
+                color: #ff6c25;
+            }
+            
+            .submenu {
+                position: static;
+                width: 100%;
+                display: none;
+                box-shadow: none;
+                background-color: #f5f5f5;
+            }
+            
+            .main-nav-item:hover .submenu {
+                display: none;
+            }
+            
+            .main-nav-item.active .submenu {
+                display: block;
+            }
+            
+            .submenu a {
+                padding: 12px 30px;
+            }
+            
+            .menu-toggle {
+                display: flex;
+            }
+            
+            .submenu-toggle {
+                display: block;
+            }
+            
+            .overlay.active {
+                display: block;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .slider-controls {
+                bottom: 10px;
+            }
+            
+            .slider-prev, .slider-next {
+                width: 30px;
+                height: 30px;
+                font-size: 14px;
+            }
+            
+            .dot {
+                width: 8px;
+                height: 8px;
+            }
+        }
+        
+        /* 파트너 로고 스타일 */
+        .partner-logos-simple {
+            margin: 30px 0;
+            padding: 0;
+        }
+        
+        .partner-row {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+        
+        .partner-logo {
+            height: 60px;
+            max-width: 120px;
+            object-fit: contain;
+            opacity: 0.8;
+            transition: opacity 0.3s ease;
+        }
+        
+        .partner-logo:hover {
+            opacity: 1;
+        }
+        
+        @media (max-width: 768px) {
+            .partner-row {
+                gap: 20px;
+            }
+            
+            .partner-logo {
+                height: 40px;
+                max-width: 80px;
+            }
+        }
+        
+        /* 헤더와 메인 슬라이더 간격 조정 */
+        .main-slider {
+            margin-top: 2rem; /* 헤더와의 간격 */
+            padding-top: 3rem; /* 상단 여백 추가 */
+        }
+        
+        /* 헤더 고정 시 슬라이더 여백 조정 */
+        .main-nav.sticky + .main-slider {
+            margin-top: 0;
+            padding-top: 6rem; /* 고정 헤더 높이만큼 여백 */
+        }
+        
+        /* 슬라이더 콘텐츠 상단 여백 */
+        .slider-content {
+            padding-top: 4rem; /* 상단 여백 증가 */
+            margin-top: 2rem; /* 추가 여백 */
+        }
+        
+        /* 모바일에서 여백 조정 */
+        @media (max-width: 768px) {
+            .main-slider {
+                margin-top: 1rem;
+                padding-top: 2rem;
+            }
+            
+            .main-nav.sticky + .main-slider {
+                padding-top: 4rem;
+            }
+            
+            .slider-content {
+                padding-top: 2rem;
+                margin-top: 1rem;
+            }
+        }
+        
+        /* 헤더 하단 여백 */
+        .main-nav {
+            margin-bottom: 1rem;
+        }
+        
+        /* 슬라이더 전체 높이 조정 */
+        .slide {
+            min-height: calc(100vh - 8rem); /* 헤더 높이를 고려한 최소 높이 */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        /* 상단 메뉴바와 메인 콘텐츠 사이 간격 조정 */
+        .main-nav {
+            margin-bottom: 40px; /* 기존보다 여유 있게 */
+        }
+        
+        /* 메인 텍스트 상단 여백 추가 */
+        .slider-content h1 {
+            margin-top: 40px; /* 메인 문구와 메뉴 간 간격 확보 */
+        }
+        
+        /* 전체 상단 padding 조정 */
+        .header-main {
+            padding-top: 20px;
+            padding-bottom: 20px;
+        }
+        
+        /* 상단 검색창과 우측 공간 정렬 개선 */
+        .search-box {
+            margin-top: 10px;
+            margin-right: 20px;
+        }
+        
+        /* 헤더 전체 여백 조정 */
+        .header-top {
+            margin-bottom: 10px;
+        }
+        
+        /* 슬라이더 상단 여백 추가 */
+        .main-slider {
+            margin-top: 30px;
+            padding-top: 20px;
+        }
+        
+        /* 슬라이더 콘텐츠 추가 여백 */
+        .slider-content {
+            padding-top: 60px; /* 상단 여백 증가 */
+            margin-top: 20px; /* 추가 여백 */
+        }
+        
+        /* 모바일 반응형 여백 조정 */
+        @media (max-width: 768px) {
+            .main-nav {
+                margin-bottom: 20px;
+            }
+            
+            .slider-content h1 {
+                margin-top: 20px;
+            }
+            
+            .main-slider {
+                margin-top: 15px;
+                padding-top: 15px;
+            }
+            
+            .slider-content {
+                padding-top: 40px;
+                margin-top: 15px;
+            }
+        }
+        
+        /* 2번째 슬라이드 오버레이 강화 */
+        #slide2 .slide-overlay {
+            background: linear-gradient(135deg, rgba(0,0,0,0.6), rgba(0,0,0,0.4));
+        }
+    </style>
+</head>
+<body>
+    <!-- 상단 헤더 -->
+    <div class="header-top">
+        <div class="header-top-inner">
+            <a href="/notice.html" data-lang-text='{"ko":"공지사항","en":"Notice","zh":"公告"}'>공지사항</a>
+            <a href="/product-inquiry.html" data-lang-text='{"ko":"제품문의","en":"Product Inquiry","zh":"产品咨询"}'>제품문의</a>
+            <a href="/sitemap.html" data-lang-text='{"ko":"사이트맵","en":"Sitemap","zh":"网站地图"}'>사이트맵</a>
+            <div class="language-selector">
+                <button class="lang-btn active" data-lang="ko">한국어</button>
+                <span class="separator">|</span>
+                <button class="lang-btn" data-lang="en">English</button>
+                <span class="separator">|</span>
+                <button class="lang-btn" data-lang="zh">中文</button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- 메인 헤더 -->
+    <div class="header-main">
+        <div class="logo">
+            <a href="/"><img src="//ecimg.cafe24img.com/pg1327b23079231000/autods1/web/upload/logo.webp" alt="오토디에스" width="180" height="50"></a>
+        </div>
+        <form class="search-box" action="/product/search.html" method="get">
+            <input type="text" name="keyword" placeholder="검색어를 입력하세요" required>
+            <button type="submit" aria-label="검색">🔍</button>
+        </form>
+        <button class="menu-toggle" aria-label="메뉴 열기">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </div>
+    
+    <!-- 메인 네비게이션 -->
+    <nav class="main-nav">
+        <div class="main-nav-inner">
+            <div class="main-nav-item has-submenu">
+                <a href="company.html">COMPANY</a>
+                <button class="submenu-toggle"></button>
+                <div class="submenu">
+                    <a href="company.html">회사소개</a>
+                    <a href="vision.html">비전</a>
+                    <a href="#">연혁</a>
+                    <a href="#">오시는 길</a>
+                </div>
+            </div>
+            <div class="main-nav-item has-submenu">
+                <a href="PIR20.html">PRODUCT</a>
+                <button class="submenu-toggle"></button>
+                <div class="submenu">
+                    <div class="submenu-item has-submenu">
+                    <a href="Inverter.html">Inverter</a>
+                        <div class="submenu">
+                            <a href="https://www.autods.co.kr/chip-conveyor.html">Chip Conveyor</a>
+                        </div>
+                    </div>
+                    <a href="PIR20.html">PIR20</a>
+                    <a href="Safety-edge.html">Safety Edge</a>
+                    <a href="SpotScan.html">SpotScan</a>
+                    <a href="TopScan.html">TopScan</a>
+                    <a href="ProLoop.html">ProLoop</a>
+                    <a href="DW-Pressure-wave.html">DW-Pressure-wave</a>
+                    <a href="Safety-switching-devices.html">Safety Switching Devices</a>
+                </div>
+            </div>
+            <div class="main-nav-item has-submenu">
+                <a href="sliding-doors.html">APPLICATION</a>
+                <button class="submenu-toggle"></button>
+                <div class="submenu">
+                    <a href="sliding-doors.html">슬라이딩 도어</a>
+                    <a href="industrial-doors.html">산업용 도어</a>
+                    <a href="public-transport.html">대중교통</a>
+                    <a href="Inverter.html">Inverter</a>
+                </div>
+            </div>
+            <div class="main-nav-item">
+                <a href="SERVICE.html">SERVICE</a>
+            </div>
+            <div class="main-nav-item">
+                <a href="notice/notice01.html">NOTICE</a>
+            </div>
+            <div class="main-nav-item">
+                <a href="product-inquiry.html">INQUIRY</a>
+            </div>
+        </div>
+    </nav>
+    <div class="overlay"></div>
+    
+    <!-- 메인 슬라이더 -->
+    <div class="main-slider" aria-label="메인 슬라이더">
+        <div class="slider-wrapper">
+            <div class="slide" id="slide1">
+                <div class="clean-background">
+                    <div class="background-image" style="background-image: url('https://ecimg.cafe24img.com/pg1327b23079231000/autods1/web/upload/A_digital_photograph_presents_a_close-up_view_of_a.png');"></div>
+                </div>
+                <div class="slide-overlay"></div>
+                <div class="slider-content">
+                    <h1 data-lang-text='{"ko":"산업 자동화의 시작, 오토디에스와 함께.","en":"Start Your Automation Journey with AutoDS.","zh":"自动化的起点，从AutoDS开始。"}'>산업 자동화의 시작, 오토디에스와 함께.</h1>
+                    <p data-lang-text='{"ko":"Bircher 센서 · Lenze 인버터 · 회전문 설계·시공","en":"Bircher Sensors · Lenze Inverters · Revolving Door Solutions","zh":"Bircher传感器 · Lenze变频器 · 旋转门解决方案"}' class="product-tags">Bircher 센서 · Lenze 인버터 · 회전문 설계·시공</p>
+                    <div class="cta-buttons">
+                        <a href="https://www.autods.co.kr/inquiry.html" class="cta-button" target="_blank">문의하기</a>
+                        <a href="#product" class="cta-button secondary">제품 보기</a>
+                    </div>
+                </div>
+            </div>
+            <div class="slide" id="slide2">
+                <div class="clean-background">
+                    <div class="background-image" style="background-image: url('https://ecimg.cafe24img.com/pg1327b23079231000/autods1/web/upload/OUR_1.png');"></div>
+                </div>
+                <div class="slide-overlay"></div>
+            </div>
+            <div class="slide" id="slide3">
+                <div class="clean-background">
+                    <div class="background-image" style="background-image: url('https://ecimg.cafe24img.com/pg1327b23079231000/autods1/web/upload/A_2D_digital_graphic_features_a_blue_gradient_back.png');"></div>
+                </div>
+                <div class="slide-overlay"></div>
+                <div class="slider-content">
+                    <h1 data-lang-text='{"ko":"전문적인 기술 지원","en":"Professional Technical Support","zh":"专业技术支持"}'>전문적인 기술 지원</h1>
+                    <p data-lang-text='{"ko":"오토디에스는 설치부터 유지보수까지 전문적인 기술 지원을 제공합니다.","en":"AutoDs provides professional technical support from installation to maintenance.","zh":"AutoDs提供从安装到维护的专业技术支持。"}'>오토디에스는 설치부터 유지보수까지 전문적인 기술 지원을 제공합니다.</p>
+                    <a href="/service.html" class="btn" data-lang-text='{"ko":"서비스 보기","en":"View Services","zh":"查看服务"}'>서비스 보기</a>
+                </div>
+            </div>
+        </div>
+        <div class="slider-controls">
+            <button class="slider-prev" aria-label="이전 슬라이드">❮</button>
+            <div class="slider-dots">
+                <button class="dot active" aria-label="첫번째 슬라이드로 이동"></button>
+                <button class="dot" aria-label="두번째 슬라이드로 이동"></button>
+                <button class="dot" aria-label="세번째 슬라이드로 이동"></button>
+            </div>
+            <button class="slider-next" aria-label="다음 슬라이드">❯</button>
+        </div>
+    </div>
+    
+<!-- 파트너사 및 인증 섹션 -->
+<!--
+<section class="bg-gray-100 py-16">
+    <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-16" data-lang-text='{"ko":"신뢰할 수 있는 파트너십","en":"Trusted Partnerships","zh":"值得信赖的合作伙伴"}'>신뢰할 수 있는 파트너십</h2>
+        
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mb-16">
+            <div class="bg-white p-6 rounded-lg shadow-md flex items-center justify-center h-32">
+                <a href="http://bircher.com/" target="_blank">
+                    <img src="//ecimg.cafe24img.com/pg1327b23079231000/autods1/web/upload/Bircher_logo.png" alt="Bircher 로고" class="max-h-16">
+                </a>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-md flex items-center justify-center h-32">
+                <a href="https://www.lenze.com/" target="_blank">
+                    <img src="//ecimg.cafe24img.com/pg1327b23079231000/autods1/web/upload/Lenze.png" alt="Lenze 로고" class="max-h-16">
+                </a>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-md flex items-center justify-center h-32">
+                <a href="https://www.assaabloy.com/kr/en" target="_blank">
+                    <img src="//ecimg.cafe24img.com/pg1327b23079231000/autods1/web/upload/ASSAABLOY_black_150mm150dpi.png" alt="ASSA ABLOY 로고" class="max-h-16">
+                </a>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-md flex items-center justify-center h-32">
+                <a href="https://www.dormakaba.com/kr-ko" target="_blank">
+                    <img src="//ecimg.cafe24img.com/pg1327b23079231000/autods1/web/upload/dormakaba-logo.png" alt="Dormakaba 로고" class="max-h-16">
+                </a>
+            </div>
+        </div>
+        
+        <div class="flex flex-col md:flex-row items-center justify-center gap-8">
+            <div class="bg-white p-6 rounded-lg shadow-md flex flex-col items-center max-w-xs text-center">
+                <div class="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mb-4 text-white text-2xl">
+                    🏆
+                </div>
+                <h3 class="text-xl font-bold mb-2" data-lang-text='{"ko":"공식 인증 파트너","en":"Official Certified Partner","zh":"官方认证合作伙伴"}'>공식 인증 파트너</h3>
+                <p class="text-gray-600" data-lang-text='{"ko":"BBC Bircher의 한국 공식 파트너로서 정품 인증 및 기술 지원","en":"Official Korean partner of BBC Bircher providing genuine certification and technical support","zh":"作为BBC Bircher的韩国官方合作伙伴，提供正品认证和技术支持"}'>BBC Bircher의 한국 공식 파트너로서 정품 인증 및 기술 지원</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-md flex flex-col items-center max-w-xs text-center">
+                <div class="w-16 h-16 bg-green-600 rounded-full flex items-center justify-center mb-4 text-white text-2xl">
+                    📊
+                </div>
+                <h3 class="text-xl font-bold mb-2" data-lang-text='{"ko":"15년+ 산업 경험","en":"15+ Years Industrial Experience","zh":"15+年行业经验"}'>15년+ 산업 경험</h3>
+                <p class="text-gray-600" data-lang-text='{"ko":"다양한 산업 분야에서의 풍부한 경험과 기술력 보유","en":"Rich experience and technical expertise in various industrial fields","zh":"在各种工业领域拥有丰富的经验和技术实力"}'>다양한 산업 분야에서의 풍부한 경험과 기술력 보유</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-md flex flex-col items-center max-w-xs text-center">
+                <div class="w-16 h-16 bg-[#ff6c25] rounded-full flex items-center justify-center mb-4 text-white text-2xl">
+                    🔧
+                </div>
+                <h3 class="text-xl font-bold mb-2" data-lang-text='{"ko":"기술 지원 서비스","en":"Technical Support Service","zh":"技术支持服务"}'>기술 지원 서비스</h3>
+                <p class="text-gray-600" data-lang-text='{"ko":"제품 설치부터 유지보수까지 전문적인 기술 지원 제공","en":"Professional technical support from product installation to maintenance","zh":"从产品安装到维护提供专业技术支持"}'>제품 설치부터 유지보수까지 전문적인 기술 지원 제공</p>
+            </div>
+        </div>
+    </div>
+</section>
+-->
+
+<!-- 주요 제품 및 서비스 -->
+<section class="py-16 bg-white">
+    <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-16" data-lang-text='{"ko":"주요 제품 및 서비스","en":"Key Products & Services","zh":"主要产品和服务"}'>주요 제품 및 서비스</h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Bircher 센서 카드 -->
+            <div class="bg-white rounded-xl shadow-xl overflow-hidden transform transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl flex flex-col">
+                <div class="h-64 bg-gray-100 overflow-hidden">
+                    <img src="//ecimg.cafe24img.com/pg1327b23079231000/autods1/web/upload/door-sensors.webp" alt="Bircher 센서" class="w-full h-full object-cover">
+                </div>
+                <div class="p-8 flex flex-col flex-grow">
+                    <div class="w-16 h-16 bg-[#ff6c25] rounded-full flex items-center justify-center mb-6 text-white text-3xl">🔍</div>
+                    <h3 class="text-2xl font-bold mb-4" data-lang-text='{"ko":"Bircher 센서","en":"Bircher Sensors","zh":"Bircher传感器"}'>Bircher 센서</h3>
+                    <p class="text-gray-600 mb-6" data-lang-text='{"ko":"스위스 BBC Bircher의 고품질 자동문 센서, 안전 엣지, 접촉 매트 등 안전 솔루션","en":"High-quality automatic door sensors, safety edges, contact mats and safety solutions from Swiss BBC Bircher","zh":"来自瑞士BBC Bircher的高品质自动门传感器、安全边缘、接触垫等安全解决方案"}'>스위스 BBC Bircher의 고품질 자동문 센서, 안전 엣지, 접촉 매트 등 안전 솔루션</p>
+                    <ul class="mb-8 text-gray-700">
+                        <li class="flex items-center mb-2" data-lang-text='{"ko":"안전 엣지 센서","en":"Safety Edge Sensors","zh":"安全边缘传感器"}'>안전 엣지 센서</li>
+                        <li class="flex items-center mb-2" data-lang-text='{"ko":"자동문 센서","en":"Automatic Door Sensors","zh":"自动门传감器"}'>자동문 센서</li>
+                        <li class="flex items-center" data-lang-text='{"ko":"압력 감지 매트","en":"Pressure Detection Mats","zh":"压力感应垫"}'>압력 감지 매트</li>
+                    </ul>
+                    <a href="https://www.autods.co.kr/inquiry.html" target="_blank" class="mt-auto block w-full py-3 px-6 text-center bg-[#ff6c25] text-white rounded-lg font-medium hover:bg-[#e55a1a] transition-colors" data-lang-text='{"ko":"문의하기","en":"Contact Us","zh":"联系我们"}'>문의하기</a>
+                </div>
+            </div>
+
+            <!-- Lenze 인버터 카드 -->
+            <div class="bg-white rounded-xl shadow-xl overflow-hidden transform transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl flex flex-col">
+                <div class="h-64 bg-gray-100 overflow-hidden">
+                    <img src="//ecimg.cafe24img.com/pg1327b23079231000/autods1/web/upload/Inverter_1.webp" alt="Lenze 인버터" class="w-full h-full object-cover">
+                </div>
+                <div class="p-8 flex flex-col flex-grow">
+                    <div class="w-16 h-16 bg-[#ff6c25] rounded-full flex items-center justify-center mb-6 text-white text-3xl">⚙️</div>
+                    <h3 class="text-2xl font-bold mb-4">Lenze 인버터</h3>
+                    <p class="text-gray-600 mb-6">고효율 인버터 제품으로 에너지 절약과 안정적인 자동화 시스템 구현</p>
+                    <ul class="mb-8 text-gray-700">
+                        <li class="flex items-center mb-2">컨베이어 라인 제어</li>
+                        <li class="flex items-center mb-2">에너지 효율 최적화</li>
+                        <li class="flex items-center">산업용 자동화 솔루션</li>
+                    </ul>
+                    <a href="https://www.autods.co.kr/inquiry.html" target="_blank" class="mt-auto block w-full py-3 px-6 text-center bg-[#ff6c25] text-white rounded-lg font-medium hover:bg-[#e55a1a] transition-colors">문의하기</a>
+                </div>
+            </div>
+
+            <!-- 회전문 솔루션 카드 -->
+            <div class="bg-white rounded-xl shadow-xl overflow-hidden transform transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl flex flex-col">
+                <div class="h-64 bg-gray-100 overflow-hidden">
+                    <img src="//ecimg.cafe24img.com/pg1327b23079231000/autods1/web/upload/visual2.webp" alt="회전문 솔루션" class="w-full h-full object-cover">
+                </div>
+                <div class="p-8 flex flex-col flex-grow">
+                    <div class="w-16 h-16 bg-[#ff6c25] rounded-full flex items-center justify-center mb-6 text-white text-3xl">🚪</div>
+                    <h3 class="text-2xl font-bold mb-4">회전문 솔루션</h3>
+                    <p class="text-gray-600 mb-6">ASSA ABLOY, Dormakaba 등 고급 회전문 설계 및 설치 솔루션</p>
+                    <ul class="mb-8 text-gray-700">
+                        <li class="flex items-center mb-2">프리미엄 빌딩 솔루션</li>
+                        <li class="flex items-center mb-2">맞춤형 설계 및 시공</li>
+                        <li class="flex items-center">유지보수 서비스</li>
+                    </ul>
+                    <a href="https://www.autods.co.kr/inquiry.html" target="_blank" class="mt-auto block w-full py-3 px-6 text-center bg-[#ff6c25] text-white rounded-lg font-medium hover:bg-[#e55a1a] transition-colors">문의하기</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 시공사례 -->
+<section class="py-16 bg-gray-50">
+    <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-16" data-lang-text='{"ko":"시공사례","en":"Construction Cases","zh":"施工案例"}'>시공사례</h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- 강동 이케아 회전문 시공 -->
+            <div class="bg-white rounded-xl shadow-xl overflow-hidden transform transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl flex flex-col">
+                <div class="h-64 bg-gray-100 overflow-hidden">
+                    <img src="//ecimg.cafe24img.com/pg1327b23079231000/autods1/web/upload/ikea.jpg" alt="강동 이케아 회전문 시공" class="w-full h-full object-cover">
+                </div>
+                <div class="p-8 flex flex-col flex-grow">
+                    <div class="w-16 h-16 bg-[#ff6c25] rounded-full flex items-center justify-center mb-6 text-white text-3xl">🏢</div>
+                    <h3 class="text-2xl font-bold mb-4">강동 이케아 회전문 시공</h3>
+                    <p class="text-gray-600 mb-6">강동 이케아 매장의 프리미엄 회전문 시스템 설계 및 시공 프로젝트</p>
+                    <ul class="mb-8 text-gray-700">
+                        <li class="flex items-center mb-2">• ASSA ABLOY 회전문 시스템</li>
+                        <li class="flex items-center mb-2">• Bircher 안전 센서 적용</li>
+                        <li class="flex items-center">• 맞춤형 디자인 및 시공</li>
+                    </ul>
+                    <a href="https://blog.naver.com/autods-/223934079514" target="_blank" class="mt-auto block w-full py-3 px-6 text-center bg-[#ff6c25] text-white rounded-lg font-medium hover:bg-[#e55a1a] transition-colors">자세히 보기</a>
+                </div>
+            </div>
+
+            <!-- DN솔루션 시공 -->
+            <div class="bg-white rounded-xl shadow-xl overflow-hidden transform transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl flex flex-col">
+                <div class="h-64 bg-gray-100 overflow-hidden">
+                    <img src="//ecimg.cafe24img.com/pg1327b23079231000/autods1/web/upload/dnsolution.png" alt="DN솔루션 시공" class="w-full h-full object-cover">
+                </div>
+                <div class="p-8 flex flex-col flex-grow">
+                    <div class="w-16 h-16 bg-[#ff6c25] rounded-full flex items-center justify-center mb-6 text-white text-3xl">🏭</div>
+                    <h3 class="text-2xl font-bold mb-4">DN솔루션 시공</h3>
+                    <p class="text-gray-600 mb-6">DN솔루션 사옥의 자동문 시스템 및 안전 센서 설치 프로젝트</p>
+                    <ul class="mb-8 text-gray-700">
+                        <li class="flex items-center mb-2">• 자동 슬라이딩 도어</li>
+                        <li class="flex items-center mb-2">• Bircher 안전 엣지 센서</li>
+                        <li class="flex items-center">• 접촉 매트 시스템</li>
+                    </ul>
+                    <a href="https://blog.naver.com/autods-/223878147101" target="_blank" class="mt-auto block w-full py-3 px-6 text-center bg-[#ff6c25] text-white rounded-lg font-medium hover:bg-[#e55a1a] transition-colors">자세히 보기</a>
+                </div>
+            </div>
+
+            <!-- 평택삼성 회전문 시공 -->
+            <div class="bg-white rounded-xl shadow-xl overflow-hidden transform transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl flex flex-col">
+                <div class="h-64 bg-gray-100 overflow-hidden">
+                    <img src="//ecimg.cafe24img.com/pg1327b23079231000/autods1/web/upload/samsung.JPG" alt="평택삼성 회전문 시공" class="w-full h-full object-cover">
+                </div>
+                <div class="p-8 flex flex-col flex-grow">
+                    <div class="w-16 h-16 bg-[#ff6c25] rounded-full flex items-center justify-center mb-6 text-white text-3xl">🏢</div>
+                    <h3 class="text-2xl font-bold mb-4">평택삼성 회전문 시공</h3>
+                    <p class="text-gray-600 mb-6">평택 삼성전자 사옥의 고급 회전문 시스템 설계 및 시공</p>
+                    <ul class="mb-8 text-gray-700">
+                        <li class="flex items-center mb-2">• Dormakaba 회전문 시스템</li>
+                        <li class="flex items-center mb-2">• Lenze 인버터 제어</li>
+                        <li class="flex items-center">• 통합 안전 시스템</li>
+                    </ul>
+                    <a href="https://blog.naver.com/autods-" target="_blank" class="mt-auto block w-full py-3 px-6 text-center bg-[#ff6c25] text-white rounded-lg font-medium hover:bg-[#e55a1a] transition-colors">자세히 보기</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+    
+    <!-- 특징 섹션 -->
+    <section class="features">
+        <h2 class="section-title">오토디에스를 선택하는 이유</h2>
+        <div class="features-container">
+            <div class="feature-item fade-in">
+                <div class="feature-icon">🌟</div>
+                <h3 class="feature-title">스위스 품질 보증</h3>
+                <p class="feature-desc">BBC Bircher의 스위스 품질 기준을 준수하는 최고 품질의 제품만을 제공합니다.</p>
+            </div>
+            <div class="feature-item fade-in">
+                <div class="feature-icon">🔧</div>
+                <h3 class="feature-title">전문 기술 지원</h3>
+                <p class="feature-desc">설치부터 유지보수까지 전문적인 기술 지원으로 문제를 신속하게 해결합니다.</p>
+            </div>
+            <div class="feature-item fade-in">
+                <div class="feature-icon">🚀</div>
+                <h3 class="feature-title">맞춤형 솔루션</h3>
+                <p class="feature-desc">고객의 요구사항에 맞는 맞춤형 센서 솔루션을 제공하여 최적의 결과를 보장합니다.</p>
+            </div>
+        </div>
+    </section>
+    
+
+    
+    <!-- 애플리케이션 섹션 -->
+    <div class="applications" style="padding: 60px 0; background-color: #f8f8f8;">
+        <h2 class="section-title">적용 분야</h2>
+        <div class="categories-container">
+            <div class="category-card fade-in">
+                <div class="category-img">
+                    <img src="//ecimg.cafe24img.com/pg1327b23079231000/autods1/web/upload/sliding-doors.webp" alt="슬라이딩 도어" width="600" height="400">
+                </div>
+                <div class="category-info">
+                    <h3>슬라이딩 도어</h3>
+                    <p>상업 시설 및 공공 건물의 슬라이딩 도어에 적용되는 센서 솔루션입니다.</p>
+                    <a href="/sliding-doors.html" class="btn btn-sm">자세히 보기</a>
+                </div>
+            </div>
+            <div class="category-card fade-in">
+                <div class="category-img">
+                    <img src="//ecimg.cafe24img.com/pg1327b23079231000/autods1/web/upload/industrial-doors.webp" alt="산업용 도어" width="600" height="400">
+                </div>
+                <div class="category-info">
+                    <h3>산업용 도어</h3>
+                    <p>공장, 창고 등 산업 시설의 대형 도어에 적용되는 안전 솔루션입니다.</p>
+                    <a href="/industrial-doors.html" class="btn btn-sm">자세히 보기</a>
+                </div>
+            </div>
+            <div class="category-card fade-in">
+                <div class="category-img">
+                    <img src="//ecimg.cafe24img.com/pg1327b23079231000/autods1/web/upload/public-transport.webp" alt="대중교통" width="600" height="400">
+                </div>
+                <div class="category-info">
+                    <h3>대중교통</h3>
+                    <p>버스, 기차 등 대중교통 차량의 도어 시스템에 적용되는 센서 솔루션입니다.</p>
+                    <a href="/public-transport.html" class="btn btn-sm">자세히 보기</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- 콜투액션 섹션 -->
+    <section class="cta">
+        <div class="cta-container">
+            <h2>센서 솔루션이 필요하신가요?</h2>
+            <p>오토디에스의 전문가가 최적의 센서 솔루션을 제안해 드립니다.</p>
+            <a href="#" class="btn btn-white" id="inquiryBtn">문의하기</a>
+        </div>
+    </section>
+    
+    <!-- 제품 카테고리 -->
+    <section class="product-categories">
+        <h2 class="section-title">제품 카테고리</h2>
+        <div class="categories-container">
+            <div class="category-card fade-in">
+                <div class="category-img">
+                    <img src="//ecimg.cafe24img.com/pg1327b23079231000/autods1/web/upload/door-sensors.webp" alt="SpotScan" width="400" height="300">
+                </div>
+                <div class="category-info">
+                    <h3>SpotScan</h3>
+                    <p>도어 측면에 설치하는 능동형 적외선 센서로, 도어가 닫히는 영역의 장애물을 감지합니다.</p>
+                    <a href="/SpotScan.html" class="btn btn-sm">자세히 보기</a>
+                </div>
+            </div>
+            <div class="category-card fade-in">
+                <div class="category-img">
+                    <img src="//ecimg.cafe24img.com/pg1327b23079231000/autods1/web/upload/safety-edges.webp" alt="Safety-edge" width="400" height="300">
+                </div>
+                <div class="category-info">
+                    <h3>Safety-edge</h3>
+                    <p>도어 가장자리의 충돌을 방지하는 안전 장치로, 사람과 물체를 보호합니다.</p>
+                    <a href="/Safety-edge.html" class="btn btn-sm">자세히 보기</a>
+                </div>
+            </div>
+            <div class="category-card fade-in">
+                <div class="category-img">
+                    <img src="//ecimg.cafe24img.com/pg1327b23079231000/autods1/web/upload/Inverter_1.webp" alt="Inverter" width="400" height="300">
+                </div>
+                <div class="category-info">
+                    <h3>Inverter</h3>
+                    <p>고효율 인버터 제품으로 에너지 절약과 안정적인 성능을 제공합니다.</p>
+                    <a href="/Inverter.html" class="btn btn-sm">자세히 보기</a>
+                </div>
+            </div>
+            <div class="category-card fade-in">
+                <div class="category-img">
+                    <img src="//ecimg.cafe24img.com/pg1327b23079231000/autods1/web/upload/loop-detectors.webp" alt="ProLoop" width="400" height="300">
+                </div>
+                <div class="category-info">
+                    <h3>ProLoop</h3>
+                    <p>차량을 감지하여 자동 게이트나 주차 시스템을 제어하는 고성능 루프 감지기입니다.</p>
+                    <a href="/ProLoop.html" class="btn btn-sm">자세히 보기</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- 푸터 -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>회사 정보</h3>
+                <div class="footer-links">
+                    <a href="/company.html">회사소개</a>
+                    <a href="/company.html#vision">비전</a>
+                    <a href="/company.html#history">연혁</a>
+                    <a href="/company.html#partners">파트너사</a>
+                    <a href="/company.html#location">오시는 길</a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h3>제품</h3>
+                <div class="footer-links">
+                    <a href="/product/list.html">제품 카테고리</a>
+                    <a href="/Inverter.html">Inverter</a>
+                    <a href="/Safety-edge.html">Safety Edge</a>
+                    <a href="/ProLoop.html">ProLoop</a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h3>고객지원</h3>
+                <div class="footer-links">
+                    <a href="/notice.html">공지사항</a>
+                    <a href="/product-inquiry.html">제품문의</a>
+                    <a href="/service.html">서비스</a>
+                    <a href="/sitemap.html">사이트맵</a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h3>연락처</h3>
+                <div class="footer-contact">
+                    <p>📞 010-2553-7150</p>
+                    <p>✉️ autods@autods.co.kr</p>
+                    <p>🏢 경기 하남시 조정대로 150 아이테코 566호</p>
+                    <div class="social-icons">
+                        <a href="#" aria-label="페이스북">F</a>
+                        <a href="#" aria-label="인스타그램">I</a>
+                        <a href="#" aria-label="유튜브">Y</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023 오토디에스 | AutoDs Global BIRCHER 버처/버쳐사의 공식 파트너사 판매처입니다. All Rights Reserved.</p>
+        </div>
+    </footer>
+    
+    <!-- 문의 모달 -->
+    <div class="modal" id="inquiryModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>제품 문의</h2>
+            <p>아래 양식을 작성하시면 빠른 시일 내에 답변 드리겠습니다.</p>
+            <form id="inquiryForm" action="/board/product/write.html" method="post">
+                <div class="form-group">
+                    <label for="name">이름 <span class="required">*</span></label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">이메일 <span class="required">*</span></label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">연락처</label>
+                    <input type="tel" id="phone" name="phone">
+                </div>
+                <div class="form-group">
+                    <label for="subject">제목 <span class="required">*</span></label>
+                    <input type="text" id="subject" name="subject" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">문의내용 <span class="required">*</span></label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" name="privacy" required>
+                        개인정보 수집 및 이용에 동의합니다. <span class="required">*</span>
+                    </label>
+                </div>
+                <button type="submit" class="btn">문의하기</button>
+            </form>
+        </div>
+    </div>
+    
+    <!-- 쿠키 정책 알림 -->
+    <div id="cookieNotice" style="display: none; position: fixed; bottom: 0; left: 0; right: 0; background-color: rgba(0,0,0,0.8); color: white; padding: 15px; text-align: center; z-index: 999;">
+        <p style="margin-bottom: 10px;">이 웹사이트는 최상의 경험을 제공하기 위해 쿠키를 사용합니다.</p>
+        <button id="acceptCookies" class="btn btn-sm" style="margin-right: 10px;">동의</button>
+        <a href="/privacy.html" class="btn btn-sm btn-white">자세히 보기</a>
+    </div>
+    
+    <!-- 맨 위로 버튼 -->
+    <button id="backToTop" style="display: none; position: fixed; bottom: 20px; right: 20px; width: 40px; height: 40px; background-color: #ff6c25; color: white; border: none; border-radius: 50%; font-size: 20px; cursor: pointer; z-index: 99;">↑</button>
+    
+    <script>
+        // 유틸리티 클래스
+        class Utils {
+            static select(selector, parent = document) {
+                return parent.querySelector(selector);
+            }
+            
+            static selectAll(selector, parent = document) {
+                return parent.querySelectorAll(selector);
+            }
+            
+            static on(element, event, handler, options = {}) {
+                if (element) {
+                    element.addEventListener(event, handler, options);
+                }
+            }
+            
+            static off(element, event, handler, options = {}) {
+                if (element) {
+                    element.removeEventListener(event, handler, options);
+                }
+            }
+            
+            static debounce(func, wait = 100) {
+                let timeout;
+                return function(...args) {
+                    clearTimeout(timeout);
+                    timeout = setTimeout(() => func.apply(this, args), wait);
+                };
+            }
+            
+            static throttle(func, limit = 100) {
+                let inThrottle;
+                return function(...args) {
+                    if (!inThrottle) {
+                        func.apply(this, args);
+                        inThrottle = true;
+                        setTimeout(() => inThrottle = false, limit);
+                    }
+                };
+            }
+        }
+        
+        // 파트너십 네트워크 시각화 클래스
+        class PartnershipsAnimation {
+            constructor(canvasId) {
+                this.canvasId = canvasId;
+                this.container = document.getElementById(canvasId);
+                this.isDestroyed = false;
+                this.animationId = null;
+                
+                // 네트워크 요소들
+                this.centerNode = null;
+                this.partnerNodes = [];
+                this.connections = [];
+                this.particles = [];
+                this.textLabels = [];
+                
+                // 파트너사 이름 정의
+                this.partnerNames = [
+                    'Bircher',
+                    'Lenze', 
+                    'ASSA ABLOY',
+                    'Dormakaba',
+                    'Siemens',
+                    'ABB',
+                    'Schneider',
+                    'Omron'
+                ];
+                
+                if (this.container) {
+                    this.init();
+                }
+            }
+            
+            init() {
+                try {
+                    // 기본 씬 설정 - 흰색 배경
+                    this.scene = new THREE.Scene();
+                    this.scene.background = new THREE.Color(0xffffff); // 흰색 배경
+                    
+                    // 카메라 설정
+                    this.camera = new THREE.PerspectiveCamera(
+                        75,
+                        this.container.clientWidth / this.container.clientHeight,
+                        0.1,
+                        1000
+                    );
+                    this.camera.position.set(0, 5, 20);
+                    this.camera.lookAt(0, 0, 0);
+                    
+                    // 렌더러 설정
+                    this.renderer = new THREE.WebGLRenderer({ antialias: true });
+                    this.renderer.setSize(this.container.clientWidth, this.container.clientHeight);
+                    this.container.appendChild(this.renderer.domElement);
+                    
+                    // 조명 설정
+                    this.setupLights();
+                    
+                    // 네트워크 생성
+                    this.createNetwork();
+                    
+                    // 데이터 파티클 생성
+                    this.createParticles();
+                    
+                    // 텍스트 라벨 생성
+                    this.createTextLabels();
+                    
+                    // 리사이즈 이벤트
+                    this.resizeHandler = () => this.onWindowResize();
+                    window.addEventListener('resize', this.resizeHandler);
+                    
+                    // 애니메이션 시작
+                    this.animate();
+                    
+                } catch (error) {
+                    console.error('PartnershipsAnimation 초기화 오류:', error);
+                }
+            }
+            
+            setupLights() {
+                // 환경광 - 흰색 배경에 맞게 조정
+                const ambientLight = new THREE.AmbientLight(0x404040, 0.8);
+                this.scene.add(ambientLight);
+                
+                // 포인트 라이트 (중앙 노드에서)
+                const pointLight = new THREE.PointLight(0xff6c25, 1.0, 100);
+                pointLight.position.set(0, 0, 0);
+                this.scene.add(pointLight);
+                
+                // 추가 조명 - 밝게 조정
+                const directionalLight = new THREE.DirectionalLight(0x666666, 0.6);
+                directionalLight.position.set(10, 10, 10);
+                this.scene.add(directionalLight);
+            }
+            
+            createNetwork() {
+                // 중앙 노드 (오토디에스) 생성
+                this.createCenterNode();
+                
+                // 8개 파트너 노드 생성
+                this.createPartnerNodes();
+                
+                // 연결선 생성
+                this.createConnections();
+            }
+            
+            createCenterNode() {
+                // 중앙 노드 지오메트리 및 재질
+                const geometry = new THREE.SphereGeometry(1.5, 32, 32);
+                const material = new THREE.MeshPhongMaterial({
+                    color: 0xff6c25,
+                    emissive: 0xff6c25,
+                    emissiveIntensity: 0.1,
+                    shininess: 100
+                });
+                
+                this.centerNode = new THREE.Mesh(geometry, material);
+                this.centerNode.position.set(0, 0, 0);
+                this.scene.add(this.centerNode);
+            }
+            
+            createPartnerNodes() {
+                const radius = 8; // 중앙에서 파트너들까지의 거리
+                const colors = [
+                    0x4a90e2,  // 파란색
+                    0x50e3c2,  // 청록색
+                    0x7ed321,  // 연두색
+                    0xf5a623,  // 주황색
+                    0xd0021b,  // 빨간색
+                    0x9013fe,  // 보라색
+                    0xbd10e0,  // 자주색
+                    0xb8e986   // 연녹색
+                ];
+                
+                for (let i = 0; i < 8; i++) {
+                    const angle = (i / 8) * Math.PI * 2;
+                    const height = Math.sin(i * 0.5) * 3; // 높이 변화
+                    
+                    const geometry = new THREE.SphereGeometry(0.8, 16, 16);
+                    const material = new THREE.MeshPhongMaterial({
+                        color: colors[i],
+                        emissive: colors[i],
+                        emissiveIntensity: 0.05,
+                        shininess: 80
+                    });
+                    
+                    const node = new THREE.Mesh(geometry, material);
+                    node.position.set(
+                        Math.cos(angle) * radius,
+                        height,
+                        Math.sin(angle) * radius
+                    );
+                    
+                    this.partnerNodes.push({
+                        mesh: node,
+                        baseAngle: angle,
+                        baseHeight: height,
+                        radius: radius,
+                        speed: 0.3 + Math.random() * 0.2,
+                        name: this.partnerNames[i]
+                    });
+                    
+                    this.scene.add(node);
+                }
+            }
+            
+            createTextLabels() {
+                // 각 파트너 노드에 대한 텍스트 라벨 생성
+                this.partnerNodes.forEach((partner, index) => {
+                    // 캔버스를 사용하여 텍스트 텍스처 생성 - 더 큰 크기
+                    const canvas = document.createElement('canvas');
+                    const context = canvas.getContext('2d');
+                    canvas.width = 512; // 캔버스 크기 2배 증가
+                    canvas.height = 128; // 캔버스 높이 2배 증가
+                    
+                    // 텍스트 스타일 설정
+                    context.fillStyle = '#ffffff';
+                    context.fillRect(0, 0, canvas.width, canvas.height);
+                    
+                    // 테두리 추가
+                    context.strokeStyle = '#333333';
+                    context.lineWidth = 3;
+                    context.strokeRect(2, 2, canvas.width - 4, canvas.height - 4);
+                    
+                    context.fillStyle = '#333333';
+                    context.font = 'bold 36px Arial'; // 폰트 크기 1.5배 증가
+                    context.textAlign = 'center';
+                    context.textBaseline = 'middle';
+                    
+                    // 텍스트 그리기
+                    context.fillText(partner.name, canvas.width / 2, canvas.height / 2);
+                    
+                    // 텍스처 생성
+                    const texture = new THREE.CanvasTexture(canvas);
+                    texture.needsUpdate = true;
+                    
+                    // 스프라이트 재질 생성
+                    const spriteMaterial = new THREE.SpriteMaterial({
+                        map: texture,
+                        transparent: true,
+                        opacity: 0.9
+                    });
+                    
+                    // 스프라이트 생성 - 더 큰 스케일
+                    const sprite = new THREE.Sprite(spriteMaterial);
+                    sprite.scale.set(6, 1.5, 1); // 가로 1.5배, 세로 1.5배 증가
+                    
+                    // 파트너 노드 뒤쪽에 위치 - 더 멀리 배치
+                    const angle = partner.baseAngle;
+                    const labelRadius = partner.radius + 3; // 거리 조금 더 증가
+                    sprite.position.set(
+                        Math.cos(angle) * labelRadius,
+                        partner.baseHeight,
+                        Math.sin(angle) * labelRadius
+                    );
+                    
+                    this.textLabels.push({
+                        sprite: sprite,
+                        partner: partner,
+                        baseAngle: angle,
+                        labelRadius: labelRadius
+                    });
+                    
+                    this.scene.add(sprite);
+                });
+            }
+            
+            createConnections() {
+                // 중앙 노드에서 각 파트너 노드로 연결선 생성
+                this.partnerNodes.forEach(partner => {
+                    const points = [
+                        new THREE.Vector3(0, 0, 0), // 중앙
+                        new THREE.Vector3().copy(partner.mesh.position) // 파트너
+                    ];
+                    
+                    const geometry = new THREE.BufferGeometry().setFromPoints(points);
+                    const material = new THREE.LineBasicMaterial({
+                        color: 0xff6c25,
+                        transparent: true,
+                        opacity: 0.4
+                    });
+                    
+                    const line = new THREE.Line(geometry, material);
+                    this.connections.push({
+                        line: line,
+                        partner: partner
+                    });
+                    
+                    this.scene.add(line);
+                });
+            }
+            
+            createParticles() {
+                const particleCount = 30; // 흰색 배경에 맞게 파티클 수 줄임
+                const geometry = new THREE.BufferGeometry();
+                const positions = [];
+                const colors = [];
+                
+                for (let i = 0; i < particleCount; i++) {
+                    // 랜덤 위치
+                    positions.push(
+                        (Math.random() - 0.5) * 25,
+                        (Math.random() - 0.5) * 15,
+                        (Math.random() - 0.5) * 25
+                    );
+                    
+                    // 어두운 색상 (흰색 배경에 잘 보이도록)
+                    colors.push(
+                        0.2 + Math.random() * 0.3,
+                        0.3 + Math.random() * 0.4,
+                        0.5 + Math.random() * 0.5
+                    );
+                }
+                
+                geometry.setAttribute('position', new THREE.Float32BufferAttribute(positions, 3));
+                geometry.setAttribute('color', new THREE.Float32BufferAttribute(colors, 3));
+                
+                const material = new THREE.PointsMaterial({
+                    size: 0.3,
+                    vertexColors: true,
+                    transparent: true,
+                    opacity: 0.6
+                });
+                
+                this.particles = new THREE.Points(geometry, material);
+                this.scene.add(this.particles);
+            }
+            
+            animate() {
+                if (this.isDestroyed) return;
+                
+                try {
+                    this.animationId = requestAnimationFrame(() => this.animate());
+                    
+                    const time = Date.now() * 0.001;
+                    
+                    // 중앙 노드 회전 및 펄스
+                    if (this.centerNode) {
+                        this.centerNode.rotation.y = time * 0.5;
+                        this.centerNode.rotation.x = Math.sin(time * 0.3) * 0.2;
+                        
+                        const pulse = 1 + Math.sin(time * 2) * 0.1;
+                        this.centerNode.scale.setScalar(pulse);
+                    }
+                    
+                    // 파트너 노드 궤도 운동
+                    this.partnerNodes.forEach((partner, index) => {
+                        const currentAngle = partner.baseAngle + time * partner.speed;
+                        const bobbing = Math.sin(time * 2 + index) * 0.5;
+                        
+                        partner.mesh.position.set(
+                            Math.cos(currentAngle) * partner.radius,
+                            partner.baseHeight + bobbing,
+                            Math.sin(currentAngle) * partner.radius
+                        );
+                        
+                        partner.mesh.rotation.y = time * 0.8;
+                    });
+                    
+                    // 텍스트 라벨 위치 업데이트
+                    this.textLabels.forEach(label => {
+                        const currentAngle = label.baseAngle + time * label.partner.speed;
+                        const bobbing = Math.sin(time * 2 + this.partnerNodes.indexOf(label.partner)) * 0.5;
+                        
+                        label.sprite.position.set(
+                            Math.cos(currentAngle) * label.labelRadius,
+                            label.partner.baseHeight + bobbing,
+                            Math.sin(currentAngle) * label.labelRadius
+                        );
+                        
+                        // 텍스트가 항상 카메라를 향하도록 (스프라이트 특성)
+                        label.sprite.lookAt(this.camera.position);
+                    });
+                    
+                    // 연결선 업데이트
+                    this.connections.forEach(conn => {
+                        const points = [
+                            new THREE.Vector3(0, 0, 0),
+                            new THREE.Vector3().copy(conn.partner.mesh.position)
+                        ];
+                        conn.line.geometry.setFromPoints(points);
+                        
+                        // 연결선 투명도 변화
+                        conn.line.material.opacity = 0.3 + Math.sin(time * 3) * 0.1;
+                    });
+                    
+                    // 데이터 파티클 움직임
+                    if (this.particles) {
+                        this.particles.rotation.y = time * 0.05;
+                        this.particles.rotation.x = Math.sin(time * 0.15) * 0.05;
+                    }
+                    
+                    // 카메라 부드러운 회전
+                    this.camera.position.x = Math.cos(time * 0.1) * 20;
+                    this.camera.position.z = Math.sin(time * 0.1) * 20;
+                    this.camera.lookAt(0, 0, 0);
+                    
+                    this.renderer.render(this.scene, this.camera);
+                } catch (error) {
+                    console.error('PartnershipsAnimation 애니메이션 오류:', error);
+                }
+            }
+            
+            onWindowResize() {
+                if (this.isDestroyed || !this.container) return;
+                
+                try {
+                    this.camera.aspect = this.container.clientWidth / this.container.clientHeight;
+                    this.camera.updateProjectionMatrix();
+                    this.renderer.setSize(this.container.clientWidth, this.container.clientHeight);
+                } catch (error) {
+                    console.error('PartnershipsAnimation 리사이즈 오류:', error);
+                }
+            }
+            
+            destroy() {
+                this.isDestroyed = true;
+                
+                try {
+                    if (this.animationId) {
+                        cancelAnimationFrame(this.animationId);
+                    }
+                    
+                    if (this.resizeHandler) {
+                        window.removeEventListener('resize', this.resizeHandler);
+                    }
+                    
+                    if (this.renderer && this.container && this.renderer.domElement) {
+                        this.container.removeChild(this.renderer.domElement);
+                    }
+                    
+                    if (this.scene) {
+                        this.scene.clear();
+                    }
+                } catch (error) {
+                    console.error('PartnershipsAnimation 정리 오류:', error);
+                }
+            }
+        }
+        
+        // 물류 박스 애니메이션 클래스
+        class LogisticsAnimation {
+            constructor(canvasId, theme = 'industrial') {
+                this.canvasId = canvasId;
+                this.container = document.getElementById(canvasId);
+                this.theme = theme;
+                this.isInitialized = false;
+                this.animationId = null;
+                
+                // 박스와 컨베이어 벨트 배열
+                this.boxes = [];
+                
+                // 테마별 설정
+                this.themeSettings = {
+                    // "모던 & 클린 테크" 테마 설정
+                    modern_clean: {
+                        bgColor: 0xffffff, // 흰색 배경
+                        lightColor: 0xffffff,
+                        boxColors: [0x4a90e2, 0xcccccc, 0x999999, 0xff6c25] // 파란색, 회색, 주황색
+                    },
+                    industrial: {
+                        bgColor: 0x1a1a2e,
+                        lightColor: 0xffffff,
+                        beltColor: 0x444444,
+                        boxColors: [0xff6c25, 0x333333, 0x666666, 0x999999]
+                    },
+                    tech: {
+                        bgColor: 0x0f0f23,
+                        lightColor: 0x88ddff,
+                        beltColor: 0x2a2a3a,
+                        boxColors: [0x00aaff, 0xff6c25, 0x44aa88, 0xaa44ff]
+                    }
+                };
+                
+                if (this.container) {
+                    this.init();
+                }
+            }
+            
+            init() {
+                if (this.isInitialized) return;
+                
+                const settings = this.themeSettings[this.theme] || this.themeSettings.modern_clean;
+
+                // 씬 생성
+                this.scene = new THREE.Scene();
+                this.scene.background = new THREE.Color(settings.bgColor);
+                this.scene.fog = new THREE.Fog(settings.bgColor, 15, 40);
+                
+                // 카메라 설정
+                this.camera = new THREE.PerspectiveCamera(
+                    60,
+                    this.container.clientWidth / this.container.clientHeight,
+                    0.1,
+                    1000
+                );
+                this.camera.position.set(0, 4, 18);
+                this.camera.lookAt(0, 0, 0);
+                
+                // 렌더러 설정
+                this.renderer = new THREE.WebGLRenderer({ antialias: true });
+                this.renderer.setSize(this.container.clientWidth, this.container.clientHeight);
+                this.renderer.shadowMap.enabled = true;
+                this.renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+                this.container.appendChild(this.renderer.domElement);
+
+                // 조명 설정 (스튜디오 스타일)
+                this.setupLights();
+                
+                // 바닥 추가
+                this.createFloor();
+
+                // 박스 그리드 생성
+                this.createBoxGrid(settings.boxColors);
+                
+                // 리사이즈 이벤트
+                this.resizeHandler = () => this.onWindowResize();
+                window.addEventListener('resize', this.resizeHandler);
+                
+                // 애니메이션 시작
+                this.animate();
+                this.isInitialized = true;
+            }
+
+            setupLights() {
+                // 부드러운 전체 조명
+                const ambientLight = new THREE.AmbientLight(0xffffff, 0.7);
+                this.scene.add(ambientLight);
+
+                // 키 라이트 (주요 광원)
+                const keyLight = new THREE.DirectionalLight(0xffffff, 0.8);
+                keyLight.position.set(-10, 15, 10);
+                keyLight.castShadow = true;
+                keyLight.shadow.mapSize.width = 2048;
+                keyLight.shadow.mapSize.height = 2048;
+                keyLight.shadow.camera.near = 0.5;
+                keyLight.shadow.camera.far = 50;
+                this.scene.add(keyLight);
+
+                // 필 라이트 (그림자 채우기)
+                const fillLight = new THREE.DirectionalLight(0xffffff, 0.4);
+                fillLight.position.set(10, 5, -10);
+                this.scene.add(fillLight);
+                
+                // 백 라이트 (윤곽 강조)
+                const backLight = new THREE.DirectionalLight(0xffffff, 0.3);
+                backLight.position.set(0, 10, -15);
+                this.scene.add(backLight);
+            }
+            
+            createFloor() {
+                const floorGeometry = new THREE.PlaneGeometry(50, 50);
+                const floorMaterial = new THREE.ShadowMaterial({ opacity: 0.15 });
+                const floor = new THREE.Mesh(floorGeometry, floorMaterial);
+                floor.rotation.x = -Math.PI / 2;
+                floor.position.y = -5;
+                floor.receiveShadow = true;
+                this.scene.add(floor);
+            }
+
+            createBoxGrid(colors) {
+                const boxSize = 1.2;
+                const spacing = 2.5;
+                const grid = { x: 5, z: 4 }; // 5x4 그리드
+
+                for (let i = 0; i < grid.x; i++) {
+                    for (let j = 0; j < grid.z; j++) {
+                        const geometry = new THREE.BoxGeometry(boxSize, boxSize, boxSize, 4, 4, 4);
+                        
+                        // 모서리를 부드럽게 하기 위해 정점 수정 (간단한 방식)
+                        const positionAttribute = geometry.attributes.position;
+                        for (let k = 0; k < positionAttribute.count; k++) {
+                            const vertex = new THREE.Vector3().fromBufferAttribute(positionAttribute, k);
+                            vertex.normalize().multiplyScalar(boxSize / Math.sqrt(3));
+                            positionAttribute.setXYZ(k, vertex.x, vertex.y, vertex.z);
+                        }
+                        geometry.computeVertexNormals();
+
+
+                        const material = new THREE.MeshStandardMaterial({
+                            color: colors[(i + j) % colors.length],
+                            roughness: 0.6,
+                            metalness: 0.1
+                        });
+
+                        const box = new THREE.Mesh(geometry, material);
+                        
+                        const x = (i - (grid.x - 1) / 2) * spacing;
+                        const z = (j - (grid.z - 1) / 2) * spacing;
+                        
+                        box.position.set(x, 0, z);
+                        box.castShadow = true;
+                        box.receiveShadow = true;
+
+                        // 각 박스에 고유한 애니메이션 속성 추가
+                        box.userData = {
+                            baseX: x,
+                            baseY: 0,
+                            baseZ: z,
+                            rotSpeed: new THREE.Vector3(
+                                Math.random() * 0.01 - 0.005,
+                                Math.random() * 0.01 - 0.005,
+                                Math.random() * 0.01 - 0.005
+                            ),
+                            bobSpeed: 0.5 + Math.random() * 0.5,
+                            bobOffset: Math.random() * Math.PI * 2
+                        };
+
+                        this.boxes.push(box);
+                        this.scene.add(box);
+                    }
+                }
+            }
+            
+            animate() {
+                if (this.isDestroyed) return;
+                
+                this.animationId = requestAnimationFrame(() => this.animate());
+                
+                const time = Date.now() * 0.001;
+                
+                // 박스 애니메이션 (떠다니며 회전)
+                this.boxes.forEach(box => {
+                    box.rotation.x += box.userData.rotSpeed.x;
+                    box.rotation.y += box.userData.rotSpeed.y;
+                    box.rotation.z += box.userData.rotSpeed.z;
+
+                    box.position.y = box.userData.baseY + Math.sin(time * box.userData.bobSpeed + box.userData.bobOffset) * 0.5;
+                });
+
+                // 카메라 부드러운 움직임
+                this.camera.position.x = Math.sin(time * 0.1) * 2;
+                this.camera.position.y = 4 + Math.cos(time * 0.07) * 1;
+                this.camera.lookAt(this.scene.position);
+                
+                this.renderer.render(this.scene, this.camera);
+            }
+            
+            onWindowResize() {
+                if (this.isDestroyed || !this.container) return;
+                
+                this.camera.aspect = this.container.clientWidth / this.container.clientHeight;
+                this.camera.updateProjectionMatrix();
+                this.renderer.setSize(this.container.clientWidth, this.container.clientHeight);
+            }
+            
+            destroy() {
+                this.isDestroyed = true;
+                
+                if (this.animationId) {
+                    cancelAnimationFrame(this.animationId);
+                }
+                
+                if (this.resizeHandler) {
+                    window.removeEventListener('resize', this.resizeHandler);
+                }
+                
+                if (this.renderer && this.container && this.renderer.domElement) {
+                    this.container.removeChild(this.renderer.domElement);
+                }
+                
+                if (this.scene) {
+                    this.scene.traverse(object => {
+                        if (object.geometry) object.geometry.dispose();
+                        if (object.material) {
+                            if (Array.isArray(object.material)) {
+                                object.material.forEach(material => material.dispose());
+                            } else {
+                                object.material.dispose();
+                            }
+                        }
+                    });
+                    this.scene.clear();
+                }
+            }
+        }
+        
+        // 솔루션 통합 애니메이션 클래스
+        class SolutionIntegrationAnimation {
+            constructor(canvasId) {
+                this.canvasId = canvasId;
+                this.container = document.getElementById(canvasId);
+                this.isInitialized = false;
+                this.animationId = null;
+                
+                if (this.container) {
+                    this.init();
+                }
+            }
+            
+            init() {
+                if (this.isInitialized) return;
+                
+                // 씬, 카메라, 렌더러 설정
+                this.scene = new THREE.Scene();
+                this.scene.background = new THREE.Color(0x0f0f23); // 어두운 기술적 배경
+                
+                this.camera = new THREE.PerspectiveCamera(
+                    75,
+                    this.container.clientWidth / this.container.clientHeight,
+                    0.1,
+                    1000
+                );
+                this.camera.position.z = 15;
+                
+                this.renderer = new THREE.WebGLRenderer({ antialias: true });
+                this.renderer.setSize(this.container.clientWidth, this.container.clientHeight);
+                this.container.appendChild(this.renderer.domElement);
+                
+                // 조명 설정
+                this.setupLights();
+                
+                // 요소 생성
+                this.createCentralCore();
+                this.createOrbitingNodes();
+                this.createConnections();
+                this.createDataParticles();
+                
+                // 리사이즈 이벤트
+                this.resizeHandler = () => this.onWindowResize();
+                window.addEventListener('resize', this.resizeHandler);
+                
+                // 애니메이션 시작
+                this.animate();
+                this.isInitialized = true;
+            }
+            
+            setupLights() {
+                const ambientLight = new THREE.AmbientLight(0x404040, 0.5);
+                this.scene.add(ambientLight);
+                
+                const pointLight = new THREE.PointLight(0xff6c25, 1, 100);
+                pointLight.position.set(0, 0, 0);
+                this.scene.add(pointLight);
+                
+                const directionalLight = new THREE.DirectionalLight(0x88ddff, 0.5);
+                directionalLight.position.set(5, 5, 5);
+                this.scene.add(directionalLight);
+            }
+            
+            createCentralCore() {
+                const geometry = new THREE.IcosahedronGeometry(2, 1);
+                const material = new THREE.MeshPhongMaterial({
+                    color: 0xff6c25,
+                    emissive: 0xff6c25,
+                    emissiveIntensity: 0.2,
+                    shininess: 50,
+                    wireframe: true
+                });
+                this.centralCore = new THREE.Mesh(geometry, material);
+                this.scene.add(this.centralCore);
+            }
+            
+            createOrbitingNodes() {
+                this.nodes = [];
+                const nodeCount = 8;
+                const radius = 7;
+                const colors = [0x00aaff, 0x44aa88, 0xaa44ff, 0xffaa44];
+                
+                for (let i = 0; i < nodeCount; i++) {
+                    const geometry = new THREE.SphereGeometry(0.5, 16, 16);
+                    const material = new THREE.MeshPhongMaterial({
+                        color: colors[i % colors.length],
+                        shininess: 80
+                    });
+                    const node = new THREE.Mesh(geometry, material);
+                    
+                    const angle = (i / nodeCount) * Math.PI * 2;
+                    const y = Math.sin(angle * 2) * 2;
+                    
+                    node.position.set(
+                        Math.cos(angle) * radius,
+                        y,
+                        Math.sin(angle) * radius
+                    );
+                    
+                    this.nodes.push({
+                        mesh: node,
+                        baseAngle: angle,
+                        radius: radius,
+                        speed: 0.2 + Math.random() * 0.2
+                    });
+                    this.scene.add(node);
+                }
+            }
+            
+            createConnections() {
+                this.connections = [];
+                this.nodes.forEach(node => {
+                    const geometry = new THREE.BufferGeometry().setFromPoints([
+                        this.centralCore.position,
+                        node.mesh.position
+                    ]);
+                    const material = new THREE.LineBasicMaterial({
+                        color: 0x88ddff,
+                        transparent: true,
+                        opacity: 0.3
+                    });
+                    const line = new THREE.Line(geometry, material);
+                    this.connections.push({ line, node });
+                    this.scene.add(line);
+                });
+            }
+            
+            createDataParticles() {
+                const particleCount = 200;
+                const geometry = new THREE.BufferGeometry();
+                const positions = [];
+                
+                for (let i = 0; i < particleCount; i++) {
+                    positions.push(
+                        (Math.random() - 0.5) * 30,
+                        (Math.random() - 0.5) * 30,
+                        (Math.random() - 0.5) * 30
+                    );
+                }
+                
+                geometry.setAttribute('position', new THREE.Float32BufferAttribute(positions, 3));
+                
+                const material = new THREE.PointsMaterial({
+                    size: 0.05,
+                    color: 0x88ddff
+                });
+                
+                this.particles = new THREE.Points(geometry, material);
+                this.scene.add(this.particles);
+            }
+            
+            animate() {
+                if (this.isDestroyed) return;
+                
+                this.animationId = requestAnimationFrame(() => this.animate());
+                
+                const time = Date.now() * 0.0005;
+                
+                this.centralCore.rotation.y = time * 0.5;
+                this.centralCore.rotation.x = time * 0.3;
+                
+                this.nodes.forEach(node => {
+                    const currentAngle = node.baseAngle + time * node.speed;
+                    const y = Math.sin(currentAngle * 2) * 2;
+                    node.mesh.position.set(
+                        Math.cos(currentAngle) * node.radius,
+                        y,
+                        Math.sin(currentAngle) * node.radius
+                    );
+                });
+                
+                this.connections.forEach(conn => {
+                    conn.line.geometry.setFromPoints([
+                        this.centralCore.position,
+                        conn.node.mesh.position
+                    ]);
+                });
+                
+                this.particles.rotation.y = time * 0.1;
+                
+                this.renderer.render(this.scene, this.camera);
+            }
+            
+            onWindowResize() {
+                if (this.isDestroyed || !this.container) return;
+                
+                this.camera.aspect = this.container.clientWidth / this.container.clientHeight;
+                this.camera.updateProjectionMatrix();
+                this.renderer.setSize(this.container.clientWidth, this.container.clientHeight);
+            }
+            
+            destroy() {
+                this.isDestroyed = true;
+                
+                if (this.animationId) {
+                    cancelAnimationFrame(this.animationId);
+                }
+                
+                if (this.resizeHandler) {
+                    window.removeEventListener('resize', this.resizeHandler);
+                }
+                
+                if (this.renderer && this.container && this.renderer.domElement) {
+                    this.container.removeChild(this.renderer.domElement);
+                }
+                
+                if (this.scene) {
+                    this.scene.clear();
+                }
+            }
+        }
+        
+        // 메인 애플리케이션 클래스
+        class App {
+            constructor() {
+                this.animations = {};
+                this.currentSlide = 1;
+                this.init();
+            }
+            
+            init() {
+                this.setupEventListeners();
+                this.observeSections();
+                this.initSlider();
+                this.initThreeJS();
+            }
+            
+            setupEventListeners() {
+                // 언어 변경
+                Utils.selectAll('.lang-btn').forEach(btn => {
+                    Utils.on(btn, 'click', () => this.changeLanguage(btn.dataset.lang));
+                });
+                
+                // 모바일 메뉴
+                const menuToggle = Utils.select('.menu-toggle');
+                const mainNav = Utils.select('.main-nav-inner');
+                const overlay = Utils.select('.overlay');
+                
+                Utils.on(menuToggle, 'click', () => {
+                    mainNav.classList.toggle('active');
+                    overlay.classList.toggle('active');
+                });
+                
+                Utils.on(overlay, 'click', () => {
+                    mainNav.classList.remove('active');
+                    overlay.classList.remove('active');
+                });
+                
+                // 서브메뉴 토글
+                Utils.selectAll('.submenu-toggle').forEach(toggle => {
+                    Utils.on(toggle, 'click', (e) => {
+                        e.preventDefault();
+                        const parentItem = e.target.closest('.main-nav-item');
+                        parentItem.classList.toggle('active');
+                        const submenu = parentItem.querySelector('.submenu');
+                        submenu.style.display = submenu.style.display === 'block' ? 'none' : 'block';
+                    });
+                });
+                
+                // 문의 모달
+                const inquiryBtn = Utils.select('#inquiryBtn');
+                const inquiryModal = Utils.select('#inquiryModal');
+                const closeModal = Utils.select('.close-modal');
+                
+                Utils.on(inquiryBtn, 'click', (e) => {
+                    e.preventDefault();
+                    inquiryModal.style.display = 'block';
+                });
+                
+                Utils.on(closeModal, 'click', () => {
+                    inquiryModal.style.display = 'none';
+                });
+                
+                Utils.on(window, 'click', (e) => {
+                    if (e.target === inquiryModal) {
+                        inquiryModal.style.display = 'none';
+                    }
+                });
+                
+                // 쿠키
+                this.handleCookies();
+                
+                // 맨 위로 버튼
+                this.handleBackToTop();
+            }
+            
+            changeLanguage(lang) {
+                Utils.selectAll('[data-lang-text]').forEach(el => {
+                    const langData = JSON.parse(el.dataset.langText);
+                    if (langData[lang]) {
+                        el.textContent = langData[lang];
+                    }
+                });
+                
+                Utils.selectAll('.lang-btn').forEach(btn => {
+                    btn.classList.toggle('active', btn.dataset.lang === lang);
+                });
+            }
+            
+            observeSections() {
+                const observer = new IntersectionObserver((entries, obs) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('visible');
+                            obs.unobserve(entry.target);
+                        }
+                    });
+                }, { threshold: 0.1 });
+                
+                Utils.selectAll('.fade-in').forEach(section => {
+                    observer.observe(section);
+                });
+            }
+            
+            initSlider() {
+                const slides = Utils.selectAll('.slide');
+                const dots = Utils.selectAll('.dot');
+                const prevBtn = Utils.select('.slider-prev');
+                const nextBtn = Utils.select('.slider-next');
+                let slideInterval;
+                
+                const showSlide = (index) => {
+                    slides.forEach((slide, i) => {
+                        slide.classList.toggle('active', i === index - 1);
+                    });
+                    dots.forEach((dot, i) => {
+                        dot.classList.toggle('active', i === index - 1);
+                    });
+                    this.currentSlide = index;
+                    this.updateThreeJS();
+                };
+                
+                const nextSlide = () => {
+                    let next = this.currentSlide % slides.length + 1;
+                    showSlide(next);
+                };
+                
+                const prevSlide = () => {
+                    let prev = (this.currentSlide - 2 + slides.length) % slides.length + 1;
+                    showSlide(prev);
+                };
+                
+                const startSlider = () => {
+                    slideInterval = setInterval(nextSlide, 5000);
+                };
+                
+                const stopSlider = () => {
+                    clearInterval(slideInterval);
+                };
+                
+                Utils.on(nextBtn, 'click', () => {
+                    nextSlide();
+                    stopSlider();
+                    startSlider();
+                });
+                
+                Utils.on(prevBtn, 'click', () => {
+                    prevSlide();
+                    stopSlider();
+                    startSlider();
+                });
+                
+                dots.forEach((dot, i) => {
+                    Utils.on(dot, 'click', () => {
+                        showSlide(i + 1);
+                        stopSlider();
+                        startSlider();
+                    });
+                });
+                
+                startSlider();
+            }
+            
+            initThreeJS() {
+                this.updateThreeJS();
+            }
+            
+            updateThreeJS() {
+                // 모든 애니메이션 정리
+                Object.values(this.animations).forEach(anim => {
+                    if (anim && typeof anim.destroy === 'function') {
+                        anim.destroy();
+                    }
+                });
+                this.animations = {};
+                
+                // 현재 슬라이드에 맞는 애니메이션 생성
+                if (this.currentSlide === 2) {
+                    // 파트너사 슬라이드 - 간단한 텍스트 애니메이션만 적용
+                    this.animatePartnerNames();
+                } else if (this.currentSlide === 3) {
+                    this.animations.slide3 = new SolutionIntegrationAnimation('three-canvas-3');
+                }
+            }
+            
+            animatePartnerNames() {
+                const partnerNames = document.querySelectorAll('.partner-name');
+                partnerNames.forEach((name, index) => {
+                    name.style.opacity = '0';
+                    name.style.transform = 'translateY(20px)';
+                    
+                    setTimeout(() => {
+                        name.style.transition = 'all 0.6s ease';
+                        name.style.opacity = '1';
+                        name.style.transform = 'translateY(0)';
+                    }, index * 100);
+                });
+            }
+            
+            handleCookies() {
+                const cookieNotice = Utils.select('#cookieNotice');
+                const acceptCookies = Utils.select('#acceptCookies');
+                
+                if (!localStorage.getItem('cookiesAccepted')) {
+                    cookieNotice.style.display = 'block';
+                }
+                
+                Utils.on(acceptCookies, 'click', () => {
+                    localStorage.setItem('cookiesAccepted', 'true');
+                    cookieNotice.style.display = 'none';
+                });
+            }
+            
+            handleBackToTop() {
+                const backToTopBtn = Utils.select('#backToTop');
+                
+                Utils.on(window, 'scroll', () => {
+                    if (window.scrollY > 300) {
+                        backToTopBtn.style.display = 'block';
+                    } else {
+                        backToTopBtn.style.display = 'none';
+                    }
+                });
+                
+                Utils.on(backToTopBtn, 'click', () => {
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                });
+            }
+        }
+        
+        // DOM 로드 후 앱 시작
+        Utils.on(document, 'DOMContentLoaded', () => {
+            new App();
+        });
+    </script>
+</body>
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // 필요한 요소들 선택
+        const menuToggle = document.querySelector('.menu-toggle');
+        const mainNav = document.querySelector('.main-nav');
+        const mainNavInner = document.querySelector('.main-nav-inner');
+        const body = document.body;
+        const submenuToggles = document.querySelectorAll('.submenu-toggle');
+        const searchToggle = document.querySelector('.search-toggle');
+        const searchBox = document.querySelector('.search-box');
+        const headerTop = document.querySelector('.header-top');
+        const headerMain = document.querySelector('.header-main');
+
+        let lastScroll = 0;
+        const scrollThreshold = 5; // 스크롤 감지 임계값
+
+        // 스크롤 이벤트 핸들러
+        function handleScroll() {
+            const currentScroll = window.pageYOffset;
+            
+            // 스크롤 방향 감지
+            if (Math.abs(currentScroll - lastScroll) < scrollThreshold) {
+                return; // 작은 스크롤 변화는 무시
+            }
+
+            if (currentScroll <= 0) {
+                // 페이지 최상단일 때
+                headerTop.classList.remove('scroll-down');
+                headerTop.classList.add('scroll-up');
+                headerMain.classList.remove('scroll-down');
+                headerMain.classList.add('scroll-up');
+            } else if (currentScroll > lastScroll) {
+                // 아래로 스크롤
+                headerTop.classList.add('scroll-down');
+                headerTop.classList.remove('scroll-up');
+                headerMain.classList.add('scroll-down');
+                headerMain.classList.remove('scroll-up');
+            } else {
+                // 위로 스크롤
+                headerTop.classList.remove('scroll-down');
+                headerTop.classList.add('scroll-up');
+                headerMain.classList.remove('scroll-down');
+                headerMain.classList.add('scroll-up');
+            }
+
+            lastScroll = currentScroll;
+        }
+
+        // 스크롤 이벤트 등록 (스로틀링 적용)
+        let ticking = false;
+        window.addEventListener('scroll', function() {
+            if (!ticking) {
+                window.requestAnimationFrame(function() {
+                    handleScroll();
+                    ticking = false;
+                });
+                ticking = true;
+            }
+        });
+
+        // 기존 코드 유지...
+        // ... existing code ...
+    });
+</script>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    // 필요한 요소들 선택
+    const menuToggle = document.querySelector('.menu-toggle');
+    const mainNav = document.querySelector('.main-nav');
+    const mainNavInner = document.querySelector('.main-nav-inner');
+    const submenuToggles = document.querySelectorAll('.submenu-toggle');
+    const overlay = document.querySelector('.overlay');
+    const body = document.body;
+
+    // 메뉴 토글 기능
+    if (menuToggle) {
+        menuToggle.addEventListener('click', function(e) {
+            e.preventDefault();
+            e.stopPropagation();
+            toggleMenu();
+        });
+    }
+
+    // 서브메뉴 토글 기능
+    submenuToggles.forEach(toggle => {
+        toggle.addEventListener('click', function(e) {
+            e.preventDefault();
+            e.stopPropagation();
+            
+            const currentItem = this.closest('.main-nav-item');
+            const currentSubmenu = currentItem.querySelector('.submenu');
+            
+            // 다른 서브메뉴 닫기
+            submenuToggles.forEach(otherToggle => {
+                if (otherToggle !== this) {
+                    const otherItem = otherToggle.closest('.main-nav-item');
+                    const otherSubmenu = otherItem.querySelector('.submenu');
+                    otherToggle.classList.remove('active');
+                    if (otherSubmenu) {
+                        otherSubmenu.classList.remove('active');
+                    }
+                }
+            });
+            
+            // 현재 서브메뉴 토글
+            this.classList.toggle('active');
+            if (currentSubmenu) {
+                currentSubmenu.classList.toggle('active');
+            }
+        });
+    });
+
+    // 메뉴 열기/닫기 함수
+    function toggleMenu() {
+        menuToggle.classList.toggle('active');
+        mainNav.classList.toggle('active');
+        overlay.classList.toggle('active');
+        body.classList.toggle('menu-open');
+    }
+
+    // 메뉴 닫기 함수
+    function closeMenu() {
+        menuToggle.classList.remove('active');
+        mainNav.classList.remove('active');
+        overlay.classList.remove('active');
+        body.classList.remove('menu-open');
+        
+        // 모든 서브메뉴 닫기
+        submenuToggles.forEach(toggle => {
+            toggle.classList.remove('active');
+            const submenu = toggle.closest('.main-nav-item').querySelector('.submenu');
+            if (submenu) {
+                submenu.classList.remove('active');
+            }
+        });
+    }
+
+    // 오버레이 클릭 시 메뉴 닫기
+    if (overlay) {
+        overlay.addEventListener('click', function(e) {
+            e.preventDefault();
+            closeMenu();
+        });
+    }
+
+    // ESC 키로 메뉴 닫기
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape') {
+            closeMenu();
+        }
+    });
+
+    // 화면 크기 변경 시 메뉴 상태 초기화
+    let resizeTimer;
+    window.addEventListener('resize', function() {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(function() {
+            if (window.innerWidth > 768) {
+                closeMenu();
+            }
+        }, 250);
+    });
+
+    // 메뉴 아이템 클릭 시 서브메뉴가 없는 경우에만 메뉴 닫기
+    const menuItems = document.querySelectorAll('.main-nav-item > a');
+    menuItems.forEach(item => {
+        item.addEventListener('click', function(e) {
+            const hasSubmenu = this.closest('.main-nav-item').querySelector('.submenu');
+            if (!hasSubmenu) {
+                closeMenu();
+            }
+        });
+    });
+});
+</script>
+
+
+
+<!-- 다국어 전환 기능 -->
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    // 현재 언어 설정 (기본값: 한국어)
+    let currentLanguage = localStorage.getItem('language') || 'ko';
+    
+    // 언어 전환 버튼들
+    const langButtons = document.querySelectorAll('.lang-btn');
+    
+    // 페이지 로드 시 저장된 언어로 설정
+    setLanguage(currentLanguage);
+    
+    // 언어 전환 버튼 이벤트 리스너
+    langButtons.forEach(button => {
+        button.addEventListener('click', function() {
+            const selectedLang = this.getAttribute('data-lang');
+            setLanguage(selectedLang);
+            localStorage.setItem('language', selectedLang);
+        });
+    });
+    
+    // 언어 설정 함수
+    function setLanguage(lang) {
+        currentLanguage = lang;
+        
+        // 모든 언어 버튼에서 active 클래스 제거
+        langButtons.forEach(btn => btn.classList.remove('active'));
+        
+        // 선택된 언어 버튼에 active 클래스 추가
+        const activeButton = document.querySelector('[data-lang="' + lang + '"]');
+        if (activeButton) {
+            activeButton.classList.add('active');
+        }
+        
+        // 모든 다국어 텍스트 요소 업데이트
+        const elements = document.querySelectorAll('[data-lang-text]');
+        elements.forEach(element => {
+            try {
+                const translations = JSON.parse(element.getAttribute('data-lang-text'));
+                if (translations[lang]) {
+                    element.textContent = translations[lang];
+                }
+            } catch (e) {
+                console.warn('Invalid JSON in data-lang-text:', e);
+            }
+        });
+        
+        // placeholder 텍스트 업데이트
+        const searchInput = document.querySelector('input[name="keyword"]');
+        if (searchInput) {
+            const placeholders = {
+                ko: '검색어를 입력하세요',
+                en: 'Enter search term',
+                zh: '请输入搜索词'
+            };
+            searchInput.placeholder = placeholders[lang] || placeholders.ko;
+        }
+    }
+});
+</script>
+
+<!-- 파트너사 캐러셀 스타일 -->
+<style>
+.partner-carousel-container {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    height: 120px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    background: #ffffff;
+    border: 1px solid #e9ecef;
+}
+
+.carousel-track {
+    will-change: transform;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+.partner-logo-item {
+    min-width: 140px;
+    width: 140px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+    background: #f8f9fa;
+    border: 1px solid #e9ecef;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.partner-logo-item:hover {
+    transform: translateY(-2px);
+    background: #ffffff;
+    border-color: #dee2e6;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.partner-logo-item.active {
+    opacity: 1 !important;
+    transform: scale(1.08) !important;
+    background: #ffffff;
+    border: 2px solid #ff6c25;
+    box-shadow: 0 2px 12px rgba(255, 108, 37, 0.15);
+}
+
+.partner-logo-item.active:hover {
+    transform: scale(1.1) !important;
+}
+
+.partner-logo-item img {
+    max-width: 85%;
+    max-height: 85%;
+    object-fit: contain;
+    filter: grayscale(20%) opacity(0.8);
+    transition: filter 0.3s ease;
+}
+
+.partner-logo-item.active img {
+    filter: grayscale(0%) opacity(1);
+}
+
+.partner-logo-item div {
+    font-weight: 600;
+    color: #555;
+    font-size: 13px;
+    text-align: center;
+    transition: color 0.3s ease;
+}
+
+.partner-logo-item.active div {
+    color: #333;
+}
+
+/* 네비게이션 버튼 */
+.carousel-nav-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #ffffff;
+    border: 1px solid #dee2e6;
+    color: #6c757d;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 20;
+}
+
+.carousel-nav-btn:hover {
+    background: #ff6c25;
+    color: white;
+    border-color: #ff6c25;
+    transform: translateY(-50%) scale(1.05);
+}
+
+.carousel-prev {
+    left: -20px;
+}
+
+.carousel-next {
+    right: -20px;
+}
+
+/* 인디케이터 점 */
+.carousel-indicators {
+    bottom: -35px;
+    z-index: 10;
+}
+
+.indicator-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #ced4da;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.indicator-dot.active {
+    background: #ff6c25;
+    transform: scale(1.3);
+}
+
+.indicator-dot:hover {
+    background: #ff6c25;
+    transform: scale(1.1);
+}
+
+/* 로딩 애니메이션 */
+.carousel-loading {
+    z-index: 30;
+    background: rgba(255, 255, 255, 0.8);
+}
+
+.loading-spinner {
+    width: 32px;
+    height: 32px;
+    border: 3px solid #e9ecef;
+    border-top: 3px solid #ff6c25;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* 반응형 디자인 */
+@media (max-width: 768px) {
+    .partner-carousel-container {
+        height: 100px;
+        max-width: 100%;
+    }
+    
+    .partner-logo-item {
+        min-width: 120px;
+        width: 120px;
+        height: 60px;
+    }
+    
+    .carousel-prev {
+        left: -12px;
+    }
+    
+    .carousel-next {
+        right: -12px;
+    }
+    
+    .carousel-nav-btn {
+        width: 36px;
+        height: 36px;
+    }
+}
+
+@media (max-width: 480px) {
+    .partner-carousel-container {
+        height: 90px;
+    }
+    
+    .partner-logo-item {
+        min-width: 110px;
+        width: 110px;
+        height: 55px;
+    }
+    
+    .carousel-prev {
+        left: -8px;
+    }
+    
+    .carousel-next {
+        right: -8px;
+    }
+    
+    .carousel-nav-btn {
+        width: 34px;
+        height: 34px;
+    }
+}
+</style>
+
+<!-- 파트너사 캐러셀 JavaScript -->
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const track = document.querySelector('.carousel-track');
+    const items = track ? Array.from(track.children) : [];
+    const indicators = document.querySelectorAll('.indicator-dot');
+    const prevBtn = document.querySelector('.carousel-prev');
+    const nextBtn = document.querySelector('.carousel-next');
+    const container = document.querySelector('.partner-carousel-container');
+    const loading = document.querySelector('.carousel-loading');
+    
+    if (items.length === 0) return;
+    
+    let current = 0;
+    let autoPlayInterval;
+    let isAutoPlaying = true;
+    let isTransitioning = false;
+    
+    // 로딩 표시
+    function showLoading() {
+        if (loading) loading.classList.remove('hidden');
+    }
+    
+    // 로딩 숨기기
+    function hideLoading() {
+        if (loading) loading.classList.add('hidden');
+    }
+    
+    // 자동 재생 시작
+    function startAutoPlay() {
+        if (autoPlayInterval) clearInterval(autoPlayInterval);
+        autoPlayInterval = setInterval(() => {
+            if (isAutoPlaying && !isTransitioning) {
+                nextSlide();
+            }
+        }, 4000);
+    }
+    
+    // 자동 재생 정지
+    function stopAutoPlay() {
+        if (autoPlayInterval) clearInterval(autoPlayInterval);
+    }
+    
+    // 다음 슬라이드
+    function nextSlide() {
+        goToSlide((current + 1) % items.length);
+    }
+    
+    // 이전 슬라이드
+    function prevSlide() {
+        goToSlide((current - 1 + items.length) % items.length);
+    }
+    
+    // 슬라이드 이동
+    function goToSlide(idx) {
+        if (!track || items.length === 0 || isTransitioning) return;
+        
+        isTransitioning = true;
+        showLoading();
+        
+        // 짧은 딜레이 후 실제 이동 (로딩 효과)
+        setTimeout(() => {
+            const itemWidth = getItemWidth();
+            const containerWidth = track.parentElement.clientWidth;
+            const centerOffset = (containerWidth - itemWidth) / 2;
+            
+            // 현재 아이템을 중앙에 위치시키기
+            const translateX = centerOffset - (itemWidth * idx);
+            track.style.transform = `translateX(${translateX}px)`;
+            
+            // active 클래스 토글
+            items.forEach((el, i) => {
+                el.classList.toggle('active', i === idx);
+            });
+            
+            // 인디케이터 업데이트
+            indicators.forEach((dot, i) => {
+                dot.classList.toggle('active', i === idx);
+            });
+            
+            current = idx;
+            
+            // 트랜지션 완료 후
+            setTimeout(() => {
+                hideLoading();
+                isTransitioning = false;
+            }, 200);
+        }, 100);
+    }
+    
+    // 현재 화면 크기에 따른 아이템 너비 계산
+    function getItemWidth() {
+        const screenWidth = window.innerWidth;
+        if (screenWidth <= 480) return 100 + 32; // 100px + margin
+        if (screenWidth <= 768) return 120 + 32; // 120px + margin
+        return 140 + 32; // 140px + margin
+    }
+    
+    // 네비게이션 버튼 이벤트
+    if (prevBtn) {
+        prevBtn.addEventListener('click', () => {
+            stopAutoPlay();
+            prevSlide();
+            setTimeout(startAutoPlay, 5000); // 5초 후 재시작
+        });
+    }
+    
+    if (nextBtn) {
+        nextBtn.addEventListener('click', () => {
+            stopAutoPlay();
+            nextSlide();
+            setTimeout(startAutoPlay, 5000); // 5초 후 재시작
+        });
+    }
+    
+    // 인디케이터 클릭 이벤트
+    indicators.forEach((dot, index) => {
+        dot.addEventListener('click', () => {
+            stopAutoPlay();
+            goToSlide(index);
+            setTimeout(startAutoPlay, 5000); // 5초 후 재시작
+        });
+    });
+    
+    // 호버 시 자동 재생 일시정지
+    if (container) {
+        container.addEventListener('mouseenter', () => {
+            isAutoPlaying = false;
+        });
+        
+        container.addEventListener('mouseleave', () => {
+            isAutoPlaying = true;
+        });
+    }
+    
+    // 파트너사 로고 클릭 시 웹사이트 이동
+    items.forEach(item => {
+        item.addEventListener('click', () => {
+            const url = item.getAttribute('data-url');
+            if (url) {
+                window.open(url, '_blank');
+            }
+        });
+    });
+    
+    // 키보드 네비게이션
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowLeft') {
+            stopAutoPlay();
+            prevSlide();
+            setTimeout(startAutoPlay, 5000);
+        } else if (e.key === 'ArrowRight') {
+            stopAutoPlay();
+            nextSlide();
+            setTimeout(startAutoPlay, 5000);
+        }
+    });
+    
+    // 터치 스와이프 지원
+    let touchStartX = 0;
+    let touchEndX = 0;
+    
+    if (container) {
+        container.addEventListener('touchstart', (e) => {
+            touchStartX = e.changedTouches[0].screenX;
+        });
+        
+        container.addEventListener('touchend', (e) => {
+            touchEndX = e.changedTouches[0].screenX;
+            handleSwipe();
+        });
+    }
+    
+    function handleSwipe() {
+        const swipeThreshold = 50;
+        const diff = touchStartX - touchEndX;
+        
+        if (Math.abs(diff) > swipeThreshold) {
+            stopAutoPlay();
+            if (diff > 0) {
+                nextSlide(); // 왼쪽 스와이프
+            } else {
+                prevSlide(); // 오른쪽 스와이프
+            }
+            setTimeout(startAutoPlay, 5000);
+        }
+    }
+    
+    // 윈도우 리사이즈 시 재조정
+    let resizeTimer;
+    window.addEventListener('resize', () => {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(() => {
+            goToSlide(current);
+        }, 250);
+    });
+    
+    // 브라우저 가시성 변경 시 자동 재생 제어
+    document.addEventListener('visibilitychange', () => {
+        if (document.hidden) {
+            stopAutoPlay();
+        } else {
+            startAutoPlay();
+        }
+    });
+    
+    // 초기 설정
+    goToSlide(0);
+    startAutoPlay();
+    
+    // 모든 이미지 로드 후 최적화
+    const images = items.filter(item => item.querySelector('img')).map(item => item.querySelector('img'));
+    let loadedImages = 0;
+    
+    images.forEach(img => {
+        if (img.complete) {
+            loadedImages++;
+        } else {
+            img.addEventListener('load', () => {
+                loadedImages++;
+                if (loadedImages === images.length) {
+                    // 모든 이미지 로드 완료
+                    hideLoading();
+                }
+            });
+        }
+    });
+    
+    // 이미지가 없는 경우 즉시 로딩 숨기기
+    if (images.length === 0) {
+        hideLoading();
+    }
+});
+</script>
+
+</html>
+                

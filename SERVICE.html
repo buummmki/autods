@@ -1,0 +1,1228 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SERVICE - BBC Bircher 한국 공식 대리점 | 오토디에스</title>
+    
+    <!-- SEO 메타 태그 -->
+    <meta name="description" content="오토디에스는 스위스 BBC Bircher의 한국 공식 대리점으로서 최고 품질의 센서 솔루션을 제공하며 전문적인 서비스를 제공합니다.">
+    <meta name="keywords" content="BBC Bircher, 오토디에스, 자동문 센서, 센서 솔루션, 기술 지원, A/S, 한국 공식 대리점">
+    
+    <!-- 파비콘 -->
+    <link rel="icon" href="//ecimg.cafe24img.com/pg1327b23079231000/autods1/web/upload/favicon.ico" type="image/x-icon">
+    <link rel="shortcut icon" href="//ecimg.cafe24img.com/pg1327b23079231000/autods1/web/upload/favicon.ico" type="image/x-icon">
+    
+    <!-- 캐노니컬 URL -->
+    <link rel="canonical" href="https://autods1.cafe24.com/service.html">
+    
+    <!-- CSS 파일 -->
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="/css/mobile.css">
+    
+    <style>
+        /* 전체 스타일 리셋 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Malgun Gothic', '맑은 고딕', sans-serif;
+        }
+        
+        body {
+            color: #333;
+            background-color: #fff;
+            line-height: 1.5;
+        }
+        
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        
+        ul, li {
+            list-style: none;
+        }
+        
+        /* 헤더 스타일 */
+        .header-top {
+            background-color: #f8f8f8;
+            border-bottom: 1px solid #e5e5e5;
+        }
+        
+        .header-top-inner {
+            display: flex;
+            justify-content: flex-end;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 8px 15px;
+            font-size: 12px;
+        }
+        
+        .header-top-inner a {
+            margin-left: 15px;
+            color: #666;
+        }
+        
+        .header-top-inner a:hover {
+            color: #ff6c25;
+        }
+        
+        .header-main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #ff6c25;
+        }
+        
+        .logo img {
+            max-height: 50px;
+        }
+        
+        .search-box {
+            position: relative;
+            width: 300px;
+            border: 1px solid #ddd;
+            border-radius: 30px;
+            overflow: hidden;
+            margin-right: 20px;
+            display: flex;
+        }
+        
+        .search-box input {
+            width: 100%;
+            padding: 10px 45px 10px 20px;
+            border: none;
+            font-size: 14px;
+            outline: none;
+            box-sizing: border-box;
+            height: 40px;
+        }
+        
+        .search-box button {
+            position: absolute;
+            right: 5px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: #f0f0f0;
+            border: none;
+            cursor: pointer;
+            color: #555;
+            font-size: 16px;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        /* 메인 네비게이션 */
+        .main-nav {
+            background-color: #ff6c25;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+        }
+        
+        .main-nav-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0;
+            width: 100%;
+        }
+        
+        .main-nav-item {
+            position: relative;
+            transition: all 0.3s ease;
+            margin: 0;
+            flex: 1;
+            text-align: center;
+        }
+        
+        .main-nav-item > a {
+            display: block;
+            padding: 15px;
+            color: white;
+            font-weight: 500;
+            text-align: center;
+            letter-spacing: 0.5px;
+            transition: all 0.3s ease;
+        }
+        
+        .main-nav-item:hover > a {
+            background-color: #e55a1a;
+        }
+        
+        /* 서브메뉴 토글 버튼 */
+        .submenu-toggle {
+            display: none;
+            background: transparent;
+            border: none;
+            position: absolute;
+            right: 5px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 30px;
+            height: 30px;
+            cursor: pointer;
+            z-index: 10;
+        }
+        
+        .submenu-toggle:before {
+            content: "+";
+            color: white;
+            font-size: 18px;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+        
+        .submenu {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            width: 100%;
+            background-color: white;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+            display: none;
+            z-index: 100;
+        }
+        
+        .main-nav-item:hover .submenu {
+            display: block;
+        }
+        
+        .submenu a {
+            display: block;
+            padding: 10px 15px;
+            color: #333;
+            border-bottom: 1px solid #eee;
+            transition: background-color 0.3s;
+            font-size: 14px;
+        }
+        
+        .submenu a:hover {
+            background-color: #f5f5f5;
+            color: #ff6c25;
+        }
+        
+        /* 모바일 메뉴 토글 버튼 */
+        .mobile-menu-toggle {
+            display: none;
+            flex-direction: column;
+            justify-content: space-between;
+            width: 30px;
+            height: 21px;
+            cursor: pointer;
+            z-index: 101;
+        }
+        
+        .mobile-menu-toggle span {
+            display: block;
+            height: 3px;
+            width: 100%;
+            background-color: #333;
+            transition: all 0.3s;
+        }
+        
+        /* 모바일 메뉴 토글 버튼 활성화 상태 */
+        .mobile-menu-toggle.active span:nth-child(1) {
+            transform: translateY(9px) rotate(45deg);
+        }
+        
+        .mobile-menu-toggle.active span:nth-child(2) {
+            opacity: 0;
+        }
+        
+        .mobile-menu-toggle.active span:nth-child(3) {
+            transform: translateY(-9px) rotate(-45deg);
+        }
+        
+        /* 푸터 스타일 */
+        .footer {
+            background-color: #333;
+            color: #ccc;
+            padding-top: 60px;
+        }
+        
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+        }
+        
+        .footer-column h3 {
+            color: white;
+            font-size: 18px;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .footer-column h3:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 30px;
+            height: 2px;
+            background-color: #ff6c25;
+        }
+        
+        .footer-links a {
+            display: block;
+            margin-bottom: 10px;
+            color: #ccc;
+            transition: color 0.3s;
+        }
+        
+        .footer-links a:hover {
+            color: white;
+        }
+        
+        .footer-contact p {
+            margin-bottom: 10px;
+        }
+        
+        .social-icons {
+            display: flex;
+            margin-top: 20px;
+        }
+        
+        .social-icons a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 36px;
+            height: 36px;
+            background-color: #444;
+            border-radius: 50%;
+            margin-right: 10px;
+            transition: background-color 0.3s;
+        }
+        
+        .social-icons a:hover {
+            background-color: #ff6c25;
+        }
+        
+        .footer-bottom {
+            background-color: #222;
+            padding: 20px 0;
+            margin-top: 40px;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        /* 맨 위로 버튼 */
+        #backToTop {
+            display: none;
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            width: 40px;
+            height: 40px;
+            background-color: #ff6c25;
+            color: white;
+            border: none;
+            border-radius: 50%;
+            font-size: 20px;
+            cursor: pointer;
+            z-index: 99;
+        }
+        
+        /* 반응형 스타일 */
+        @media (max-width: 992px) {
+            .header-main {
+                position: relative;
+            }
+            
+            .mobile-menu-toggle {
+                display: flex;
+                position: absolute;
+                right: 15px;
+                top: 50%;
+                transform: translateY(-50%);
+            }
+            
+            .main-nav {
+                position: fixed;
+                top: 0;
+                left: -100%;
+                width: 80%;
+                max-width: 300px;
+                height: 100vh;
+                background-color: #333;
+                transition: left 0.3s ease;
+                z-index: 100;
+                overflow-y: auto;
+            }
+            
+            .main-nav.active {
+                left: 0;
+            }
+            
+            .main-nav-inner {
+                flex-direction: column;
+                padding: 60px 0 20px;
+            }
+            
+            .main-nav-item {
+                width: 100%;
+                position: relative;
+            }
+            
+            .main-nav-item > a {
+                padding: 15px;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            }
+            
+            .submenu-toggle {
+                display: block;
+            }
+            
+            .submenu {
+                position: static;
+                width: 100%;
+                display: none;
+                box-shadow: none;
+                background-color: #444;
+            }
+            
+            .submenu.active {
+                display: block;
+            }
+            
+            .overlay {
+                display: none;
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                background-color: rgba(0, 0, 0, 0.5);
+                z-index: 99;
+            }
+            
+            .overlay.active {
+                display: block;
+            }
+        }
+        
+        /* SERVICE 페이지 스타일 */
+        .service-banner {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('//ecimg.cafe24img.com/pg1327b23079231000/autods1/web/upload/service-banner.webp') center/cover no-repeat;
+            height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+        
+        .service-banner h1 {
+            font-size: 36px;
+            margin-bottom: 15px;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+        }
+        
+        .service-banner p {
+            font-size: 18px;
+            max-width: 800px;
+            margin: 0 auto;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+        }
+        
+        .bircher-intro {
+            padding: 60px 0;
+            background-color: #fff;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+        
+        .intro-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+        
+        .intro-img img {
+            width: 100%;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .intro-content h2 {
+            font-size: 28px;
+            margin-bottom: 20px;
+            color: #333;
+            position: relative;
+            padding-bottom: 15px;
+        }
+        
+        .intro-content h2:after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 50px;
+            height: 3px;
+            background-color: #ff6c25;
+        }
+        
+        .intro-content p {
+            margin-bottom: 15px;
+            line-height: 1.6;
+            color: #555;
+        }
+        
+        .benefits {
+            padding: 60px 0;
+            background-color: #f8f8f8;
+        }
+        
+        .benefits-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        .benefits-title h2 {
+            font-size: 28px;
+            color: #333;
+            position: relative;
+            padding-bottom: 15px;
+            margin-bottom: 15px;
+        }
+        
+        .benefits-title h2:after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 3px;
+            background-color: #ff6c25;
+            margin: 15px auto 0;
+        }
+        
+        .benefits-title p {
+            max-width: 700px;
+            margin: 0 auto;
+            color: #666;
+        }
+        
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+        
+        .benefit-card {
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .benefit-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+        
+        .benefit-icon {
+            font-size: 48px;
+            color: #ff6c25;
+            margin-bottom: 20px;
+            display: inline-block;
+        }
+        
+        .benefit-card h3 {
+            font-size: 20px;
+            margin-bottom: 15px;
+            color: #333;
+        }
+        
+        .benefit-card p {
+            color: #666;
+            font-size: 15px;
+            line-height: 1.6;
+        }
+        
+        .service-types {
+            padding: 60px 0;
+            background-color: #fff;
+        }
+        
+        .service-types-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        .service-types-title h2 {
+            font-size: 28px;
+            color: #333;
+            position: relative;
+            padding-bottom: 15px;
+            margin-bottom: 15px;
+        }
+        
+        .service-types-title h2:after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 3px;
+            background-color: #ff6c25;
+            margin: 15px auto 0;
+        }
+        
+        .service-types-title p {
+            max-width: 700px;
+            margin: 0 auto;
+            color: #666;
+        }
+        
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .service-card {
+            border: 1px solid #eee;
+            border-radius: 8px;
+            overflow: hidden;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+        
+        .service-img {
+            height: 200px;
+            overflow: hidden;
+        }
+        
+        .service-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s;
+        }
+        
+        .service-card:hover .service-img img {
+            transform: scale(1.05);
+        }
+        
+        .service-info {
+            padding: 20px;
+        }
+        
+        .service-info h3 {
+            font-size: 20px;
+            margin-bottom: 15px;
+            color: #333;
+        }
+        
+        .service-info p {
+            color: #666;
+            font-size: 15px;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+        
+        .contact-section {
+            padding: 60px 0;
+            background-color: #f8f8f8;
+        }
+        
+        .contact-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+        
+        .contact-info h2 {
+            font-size: 28px;
+            margin-bottom: 20px;
+            color: #333;
+            position: relative;
+            padding-bottom: 15px;
+        }
+        
+        .contact-info h2:after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 50px;
+            height: 3px;
+            background-color: #ff6c25;
+        }
+        
+        .contact-info p {
+            margin-bottom: 20px;
+            line-height: 1.6;
+            color: #555;
+        }
+        
+        .contact-details {
+            margin-top: 30px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        
+        .contact-icon {
+            font-size: 20px;
+            color: #ff6c25;
+            margin-right: 15px;
+            width: 40px;
+            height: 40px;
+            background-color: #fff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+        
+        .contact-text {
+            font-size: 16px;
+            color: #555;
+        }
+        
+        .contact-form {
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 500;
+            color: #333;
+        }
+        
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+        
+        .form-group textarea {
+            height: 120px;
+            resize: vertical;
+        }
+        
+        .required {
+            color: #ff6c25;
+            margin-left: 3px;
+        }
+        
+        .form-info {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 15px;
+            font-style: italic;
+            line-height: 1.4;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background-color: #ff6c25;
+            color: white;
+            border-radius: 4px;
+            font-weight: 500;
+            transition: background-color 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .btn:hover {
+            background-color: #e55a1a;
+        }
+        
+        .btn-sm {
+            font-size: 13px;
+            padding: 8px 15px;
+        }
+        
+        @media (max-width: 992px) {
+            .intro-grid,
+            .contact-wrapper {
+                grid-template-columns: 1fr;
+            }
+            
+            .intro-img {
+                order: -1;
+            }
+            
+            .benefits-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .benefits-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .service-banner h1 {
+                font-size: 30px;
+            }
+            
+            .service-banner p {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- 상단 헤더 -->
+    <div class="header-top">
+        <div class="header-top-inner">
+            <a href="/board/notice/list.html?board_no=1">공지사항</a>
+            <a href="/board/product/list.html?board_no=6">제품문의</a>
+            <a href="/sitemap.html">사이트맵</a>
+        </div>
+    </div>
+    
+    <!-- 메인 헤더 -->
+    <div class="header-main">
+        <div class="logo">
+            <a href="/"><img src="//ecimg.cafe24img.com/pg1327b23079231000/autods1/web/upload/logo.webp" alt="오토디에스" width="180" height="50"></a>
+        </div>
+        <div class="mobile-menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <form class="search-box" action="/product/search.html" method="get">
+            <input type="text" name="keyword" placeholder="검색어를 입력하세요" required>
+            <button type="submit" aria-label="검색">🔍</button>
+        </form>
+    </div>
+    
+    <!-- 메인 네비게이션 -->
+    <nav class="main-nav">
+        <div class="main-nav-inner">
+            <div class="main-nav-item has-submenu">
+                <a href="company.html">COMPANY</a>
+                <button class="submenu-toggle"></button>
+                <div class="submenu">
+                    <a href="company.html">회사소개</a>
+                    <a href="vision.html">비전</a>
+                    <a href="#">연혁</a>
+                    <a href="#">오시는 길</a>
+                </div>
+            </div>
+            <div class="main-nav-item has-submenu">
+                <a href="PIR20.html">PRODUCT</a>
+                <button class="submenu-toggle"></button>
+                <div class="submenu">
+                    <div class="submenu-item has-submenu">
+                    <a href="Inverter.html">Inverter</a>
+                        <div class="submenu">
+                            <a href="https://www.autods.co.kr/chip-conveyor.html">Chip Conveyor</a>
+                        </div>
+                    </div>
+                    <a href="PIR20.html">PIR20</a>
+                    <a href="Safety-edge.html">Safety Edge</a>
+                    <a href="SpotScan.html">SpotScan</a>
+                    <a href="TopScan.html">TopScan</a>
+                    <a href="ProLoop.html">ProLoop</a>
+                    <a href="DW-Pressure-wave.html">DW-Pressure-wave</a>
+                    <a href="Safety-switching-devices.html">Safety Switching Devices</a>
+                </div>
+            </div>
+            <div class="main-nav-item has-submenu">
+                <a href="sliding-doors.html">APPLICATION</a>
+                <button class="submenu-toggle"></button>
+                <div class="submenu">
+                    <a href="sliding-doors.html">슬라이딩 도어</a>
+                    <a href="industrial-doors.html">산업용 도어</a>
+                    <a href="public-transport.html">대중교통</a>
+                    <a href="Inverter.html">Inverter</a>
+                </div>
+            </div>
+            <div class="main-nav-item">
+                <a href="SERVICE.html">SERVICE</a>
+            </div>
+            <div class="main-nav-item">
+                <a href="/board/notice/list.html?board_no=1">NOTICE</a>
+            </div>
+            <div class="main-nav-item">
+                <a href="product-inquiry.html">INQUIRY</a>
+            </div>
+        </div>
+    </nav>
+    <div class="overlay"></div>
+    
+    <!-- 서비스 배너 -->
+    <div class="service-banner">
+        <div class="banner-content">
+            <h1>BBC Bircher 한국 공식 대리점</h1>
+            <p>오토디에스는 스위스 BBC Bircher의 한국 공식 대리점으로서 최고 품질의 센서 솔루션과 전문적인 서비스를 제공합니다.</p>
+        </div>
+    </div>
+    
+    <!-- BBC Bircher 소개 섹션 -->
+    <section class="bircher-intro">
+        <div class="container">
+            <div class="intro-grid">
+                <div class="intro-content">
+                    <h2>BBC Bircher - 스위스 품질의 센서 솔루션</h2>
+                    <p>BBC Bircher는 자동문, 산업용 도어, 대중교통 시스템 등을 위한 고품질 센서 솔루션을 제공하는 스위스의 선도적인 기업입니다. 1950년 설립 이래로 70년 이상 혁신적인 기술력과 탁월한 품질로 전 세계 시장에서 신뢰를 받고 있습니다.</p>
+                    <p>BBC Bircher의 제품은 스위스 본사에서 엄격한 품질 관리 하에 생산되며, 높은 신뢰성과 긴 수명, 우수한 안전성으로 정평이 나 있습니다. 특히 자동문 센서, 안전 엣지, 루프 감지기 등의 제품은 전 세계 다양한 산업 현장에서 중요한 역할을 수행하고 있습니다.</p>
+                    <p>오토디에스는 BBC Bircher의 한국 공식 대리점으로서, 한국 시장에 최고 품질의 BBC Bircher 제품을 공급하고 전문적인 기술 지원을 제공하고 있습니다. 저희는 고객의 요구사항에 맞는 최적의
+                    센서 솔루션을 제안하고, 설치부터 유지보수까지 원활한 서비스를 보장합니다.</p>
+                </div>
+                <div class="intro-img">
+                    <img src="//ecimg.cafe24img.com/pg1327b23079231000/autods1/web/upload/logo.webp" alt="BBC Bircher 본사" width="400" height="300">
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- 공식 대리점 혜택 -->
+    <section class="benefits">
+        <div class="container">
+            <div class="benefits-title">
+                <h2>공식 대리점 혜택</h2>
+                <p>오토디에스는 BBC Bircher의 한국 공식 대리점으로서 다양한 혜택과 서비스를 제공합니다.</p>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">🔍</div>
+                    <h3>정품 보증</h3>
+                    <p>BBC Bircher의 정품만을 취급하며, 제품의 진품 여부와 품질을 100% 보증합니다. 모든 제품은 스위스 본사의 품질 관리 시스템을 통과한 제품입니다.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🛠️</div>
+                    <h3>전문 기술 지원</h3>
+                    <p>BBC Bircher 제품에 대한 깊은 이해와 기술적 전문성을 바탕으로 설치부터 유지보수까지 전문적인 기술 지원을 제공합니다.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">⚡</div>
+                    <h3>신속한 A/S</h3>
+                    <p>문제 발생 시 신속하게 대응하고 해결책을 제시합니다. 정확한 진단과 효율적인 수리로 시스템 다운타임을 최소화합니다.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">📦</div>
+                    <h3>안정적인 공급</h3>
+                    <p>BBC Bircher 제품을 안정적으로 공급하며, 필요한 부품과 소모품을 적시에 확보할 수 있도록 지원합니다.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">💼</div>
+                    <h3>컨설팅 서비스</h3>
+                    <p>고객의 요구사항과 환경에 맞는 최적의 센서 솔루션을 제안합니다. 프로젝트 초기 단계부터 전문적인 컨설팅을 제공합니다.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🌐</div>
+                    <h3>글로벌 네트워크</h3>
+                    <p>BBC Bircher의 글로벌 네트워크를 통해 최신 기술 동향과 제품 정보를 빠르게 접하고 고객에게 전달합니다.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- 서비스 유형 -->
+    <section class="service-types">
+        <div class="container">
+            <div class="service-types-title">
+                <h2>제공 서비스</h2>
+                <p>오토디에스는 다양한 서비스를 통해 고객의 요구사항을 충족시키고 최상의 결과를 제공합니다.</p>
+            </div>
+            <div class="service-grid">
+                <div class="service-card">
+                    <div class="service-info">
+                        <h3>설치 서비스</h3>
+                        <p>전문 기술진이 BBC Bircher 제품의 설치를 담당하여 최적의 성능을 발휘할 수 있도록 합니다. 정확한 설치는 제품의 수명과 성능에 직접적인 영향을 미칩니다.</p>
+                        <a href="/board/product/list.html?board_no=6" class="btn btn-sm">문의하기</a>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-info">
+                        <h3>유지보수 서비스</h3>
+                        <p>정기적인 점검과 유지보수를 통해 시스템의 안정적인 운영을 보장합니다. 문제를 사전에 파악하고 예방하여 갑작스러운 고장을 방지합니다.</p>
+                        <a href="/board/product/list.html?board_no=6" class="btn btn-sm">문의하기</a>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-info">
+                        <h3>수리 서비스</h3>
+                        <p>제품에 문제가 발생했을 때 신속하고 정확한 진단과 수리를 제공합니다. 원인을 정확히 파악하고 효율적으로 해결하여 시스템의 다운타임을 최소화합니다.</p>
+                        <a href="/board/product/list.html?board_no=6" class="btn btn-sm">문의하기</a>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-info">
+                        <h3>교육 서비스</h3>
+                        <p>고객사 담당자에게 BBC Bircher 제품의 사용법과 기본적인 유지보수 방법을 교육합니다. 올바른 사용과 관리로 제품의 성능을 최대화할 수 있습니다.</p>
+                        <a href="/board/product/list.html?board_no=6" class="btn btn-sm">문의하기</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- 연락처 및 문의 -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h2>문의하기</h2>
+                    <p>BBC Bircher 제품에 대한 궁금한 점이나 서비스 요청이 있으시면 언제든지 연락 주세요. 전문 상담원이 친절하게 답변해 드립니다.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">📞</div>
+                            <div class="contact-text">010-2553-7150</div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📧</div>
+                            <div class="contact-text">autods@autods.co.kr</div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">🏢</div>
+                            <div class="contact-text">경기 하남시 조정대로 150 아이테코 566호</div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">⏰</div>
+                            <div class="contact-text">평일 09:00 - 18:00 (공휴일 제외)</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label>이름 <span class="required">*</span></label>
+                            <input type="text" name="name" id="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label>이메일 <span class="required">*</span></label>
+                            <input type="email" name="email" id="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label>연락처</label>
+                            <input type="tel" name="phone" id="phone">
+                        </div>
+                        <div class="form-group">
+                            <label>문의 유형 <span class="required">*</span></label>
+                            <select name="inquiry_type" id="inquiry_type" required>
+                                <option value="">선택해주세요</option>
+                                <option value="product">제품 문의</option>
+                                <option value="installation">설치 서비스</option>
+                                <option value="maintenance">유지보수 서비스</option>
+                                <option value="repair">수리 서비스</option>
+                                <option value="training">교육 서비스</option>
+                                <option value="other">기타</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>문의 내용 <span class="required">*</span></label>
+                            <textarea name="message" id="message" required></textarea>
+                        </div>
+                        <div class="form-group">
+                            <p class="form-info">※ 문의하기 버튼을 클릭하면 이메일 앱이 실행됩니다. 혹은 직접 이메일을 보내실 수 있습니다: <a href="mailto:autods39@autods.co.kr">autods39@autods.co.kr</a></p>
+                        </div>
+                        <button type="button" id="submitBtn" class="btn">문의하기</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- 푸터 -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>회사 정보</h3>
+                <div class="footer-links">
+                    <a href="/company.html">회사소개</a>
+                    <a href="/company.html#vision">비전</a>
+                    <a href="/company.html#history">연혁</a>
+                    <a href="/company.html#location">오시는 길</a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h3>제품</h3>
+                <div class="footer-links">
+                    <a href="/Inverter.html">Inverter</a>
+                    <a href="/PIR20.html">PIR20</a>
+                    <a href="/Safety-edge.html">Safety Edge</a>
+                    <a href="/SpotScan.html">SpotScan</a>
+                    <a href="/TopScan.html">TopScan</a>
+                    <a href="/ProLoop.html">ProLoop</a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h3>응용 분야</h3>
+                <div class="footer-links">
+                    <a href="/sliding-doors.html">슬라이딩 도어</a>
+                    <a href="/industrial-doors.html">산업용 도어</a>
+                    <a href="/public-transport.html">대중교통</a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h3>고객 지원</h3>
+                <div class="footer-links">
+                    <a href="/SERVICE.html">서비스</a>
+                    <a href="/board/notice/list.html?board_no=1">공지사항</a>
+                    <a href="/board/product/list.html?board_no=6">제품문의</a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h3>연락처</h3>
+                <div class="footer-contact">
+                    <p>📞 010-2553-7150</p>
+                    <p>📧 autods@autods.co.kr</p>
+                    <p>🏢 경기 하남시 조정대로 150 아이테코 566호</p>
+                    <div class="social-icons">
+                        <a href="#" aria-label="페이스북"><span>📱</span></a>
+                        <a href="#" aria-label="인스타그램"><span>📸</span></a>
+                        <a href="#" aria-label="유튜브"><span>📺</span></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023 오토디에스 | BBC Bircher 한국 공식 대리점 | 사업자등록번호: 546-63-00326</p>
+        </div>
+    </footer>
+    
+    <!-- 맨 위로 스크롤 버튼 -->
+    <button id="backToTop" aria-label="맨 위로 스크롤">↑</button>
+    
+    <!-- 자바스크립트 -->
+    <script>
+        // 모바일 메뉴 토글
+        const mobileMenuToggle = document.querySelector('.mobile-menu-toggle');
+        const mainNav = document.querySelector('.main-nav');
+        const overlay = document.querySelector('.overlay');
+        
+        mobileMenuToggle.addEventListener('click', function() {
+            this.classList.toggle('active');
+            mainNav.classList.toggle('active');
+            overlay.classList.toggle('active');
+            document.body.classList.toggle('no-scroll');
+        });
+        
+        // 서브메뉴 토글
+        const submenuToggles = document.querySelectorAll('.submenu-toggle');
+        
+        submenuToggles.forEach(toggle => {
+            toggle.addEventListener('click', function() {
+                this.classList.toggle('active');
+                const submenu = this.nextElementSibling;
+                submenu.classList.toggle('active');
+            });
+        });
+        
+        // 오버레이 클릭 시 메뉴 닫기
+        overlay.addEventListener('click', function() {
+            mobileMenuToggle.classList.remove('active');
+            mainNav.classList.remove('active');
+            this.classList.remove('active');
+            document.body.classList.remove('no-scroll');
+        });
+        
+        // 맨 위로 스크롤 버튼
+        const backToTopButton = document.getElementById('backToTop');
+        
+        window.addEventListener('scroll', function() {
+            if (window.pageYOffset > 300) {
+                backToTopButton.style.display = 'block';
+            } else {
+                backToTopButton.style.display = 'none';
+            }
+        });
+        
+        backToTopButton.addEventListener('click', function() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+        
+        // 문의하기 폼 제출 처리
+        document.getElementById('submitBtn').addEventListener('click', function() {
+            // 폼 유효성 검사
+            const nameInput = document.getElementById('name');
+            const emailInput = document.getElementById('email');
+            const phoneInput = document.getElementById('phone');
+            const inquiryTypeInput = document.getElementById('inquiry_type');
+            const messageInput = document.getElementById('message');
+            
+            if (!nameInput.value || !emailInput.value || !inquiryTypeInput.value || !messageInput.value) {
+                alert('필수 항목을 모두 입력해주세요.');
+                return;
+            }
+            
+            // 이메일 내용 구성
+            const subject = `[오토디에스 문의] ${inquiryTypeInput.options[inquiryTypeInput.selectedIndex].text} - ${nameInput.value}`;
+            let body = `이름: ${nameInput.value}\n`;
+            body += `이메일: ${emailInput.value}\n`;
+            body += `연락처: ${phoneInput.value || '미입력'}\n`;
+            body += `문의 유형: ${inquiryTypeInput.options[inquiryTypeInput.selectedIndex].text}\n\n`;
+            body += `문의 내용:\n${messageInput.value}`;
+            
+            // mailto 링크 생성 및 실행
+            const mailtoLink = `mailto:autods39@autods.co.kr?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+            window.location.href = mailtoLink;
+        });
+        
+        // 고해상도 디스플레이에서의 부드러운 이미지 렌더링
+        window.addEventListener('DOMContentLoaded', (event) => {
+            // 이미지 로드 완료 후 페이드인 효과 적용
+            const images = document.querySelectorAll('img');
+            images.forEach(img => {
+                if (img.complete) {
+                    img.classList.add('loaded');
+                } else {
+                    img.addEventListener('load', function() {
+                        this.classList.add('loaded');
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>

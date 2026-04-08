@@ -1,0 +1,195 @@
+<!--@layout(/layout/basic/layout.html)-->
+<div id="contents">
+    <div class="solution-container">
+        <!-- 솔루션 헤더 섹션 -->
+        <section class="solution-header">
+            <h2 class="solution-title">Solution</h2>
+            <p class="solution-description">최적의 자동화 솔루션을 제공합니다</p>
+        </section>
+
+        <!-- 솔루션 항목 섹션 -->
+        <section class="solution-items">
+            <!-- 자동문 솔루션 -->
+            <div class="solution-item">
+                <div class="solution-content">
+                    <h3>자동문 솔루션</h3>
+                    <p>안전하고 효율적인 자동문 시스템을 위한 토탈 솔루션을 제공합니다.</p>
+                    <ul class="solution-features">
+                        <li>안전 센서 시스템</li>
+                        <li>자동문 제어 장치</li>
+                        <li>모션 감지 시스템</li>
+                        <li>원격 모니터링</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 산업용 솔루션 -->
+            <div class="solution-item">
+                <div class="solution-content">
+                    <h3>산업용 솔루션</h3>
+                    <p>산업 현장의 자동화를 위한 맞춤형 솔루션을 제공합니다.</p>
+                    <ul class="solution-features">
+                        <li>공장 자동화 시스템</li>
+                        <li>생산라인 안전장치</li>
+                        <li>품질 관리 시스템</li>
+                        <li>스마트 팩토리 솔루션</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 보안 솔루션 -->
+            <div class="solution-item">
+                <div class="solution-content">
+                    <h3>보안 솔루션</h3>
+                    <p>건물과 시설의 안전을 위한 통합 보안 솔루션을 제공합니다.</p>
+                    <ul class="solution-features">
+                        <li>출입 통제 시스템</li>
+                        <li>보안 센서</li>
+                        <li>CCTV 연동</li>
+                        <li>통합 관제 시스템</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 문의 섹션 -->
+        <section class="contact-section">
+            <div class="contact-content">
+                <h3>맞춤 솔루션 문의</h3>
+                <p>프로젝트에 맞는 최적의 솔루션을 제안해드립니다.</p>
+                <a href="/skin-skin3/board/product/list.html?board_no=6" class="contact-button">문의하기</a>
+            </div>
+        </section>
+    </div>
+</div>
+
+<style>
+/* 솔루션 페이지 스타일 */
+.solution-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+/* 헤더 섹션 */
+.solution-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.solution-title {
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.solution-description {
+    font-size: 18px;
+    color: #666;
+}
+
+/* 솔루션 아이템 */
+.solution-item {
+    margin-bottom: 60px;
+    padding: 40px;
+    background: #f8f8f8;
+    border-radius: 10px;
+}
+
+.solution-content h3 {
+    font-size: 28px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.solution-content p {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.solution-features {
+    list-style: none;
+    padding: 0;
+}
+
+.solution-features li {
+    position: relative;
+    padding-left: 20px;
+    margin-bottom: 10px;
+    color: #555;
+}
+
+.solution-features li:before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: #ff6c25;
+}
+
+/* 문의 섹션 */
+.contact-section {
+    background: #f8f8f8;
+    padding: 60px;
+    border-radius: 10px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.contact-content h3 {
+    font-size: 28px;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.contact-content p {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.contact-button {
+    display: inline-block;
+    padding: 15px 40px;
+    background: #ff6c25;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: background 0.3s ease;
+}
+
+.contact-button:hover {
+    background: #e55a1a;
+}
+
+/* 반응형 디자인 */
+@media screen and (max-width: 768px) {
+    .solution-container {
+        padding: 40px 15px;
+    }
+
+    .solution-title {
+        font-size: 28px;
+    }
+
+    .solution-description {
+        font-size: 16px;
+    }
+
+    .solution-item {
+        padding: 30px;
+        margin-bottom: 30px;
+    }
+
+    .solution-content h3 {
+        font-size: 24px;
+    }
+
+    .contact-section {
+        padding: 30px;
+    }
+}
+</style>
